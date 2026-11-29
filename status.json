@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-11-29.1"
+    "docVersion": "2026-11-29.2"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -200,6 +200,10 @@
     {
       "item": "This status board",
       "detail": "A public, read-only description of the system, served by the always-on process and updated in the same commit as each change."
+    },
+    {
+      "item": "Quest rework, phases 3 to 5",
+      "detail": "One centred quest window for every add button, with parts that explain a quest (it is still claimed once) and one count per quest; then the quest cards; then habits. The price book window and the small price book line on cards come with phase 3."
     }
   ],
   "roadmap": [
@@ -233,6 +237,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "WP is paid by the hour, with a pocket and a price book",
+      "detail": "Phase 2 of the quest rework. Every new or edited quest rating is priced by formula version 3: work = 2 x hours x (1 + 0.4C + 0.3E), so an easy hour pays 2 WP and hard thinking or effort make every minute heavier; a start bonus of 0, 0, 1.5, 3 or 5 for resistance 0 to 4 is paid once; the base is work plus start in 0.05 steps (at least 0.05), and the type then multiplies it (Milestone and Challenge x1.2, Recovery x0.5). The old log formula paid more for splitting one hour into four quests than for the hour; now time adds up. The labels are Tiny under 2, Normal 2 to 6, Hard 6 to 15 and Very Hard 15 and up. A quest rated on version 2 keeps the price it was made with until it is edited. Go, the PC form and the phone share one rounding line (a half step rounds up) and are checked against cases worked out by a separate script with exact decimals. WP amounts are now kept in 0.05 steps everywhere (quests, skills, branches, the ledger, history); the WP to spend stays whole, and the rest waits in a pocket shown beside it (for example 52 WP, pocket 0.65) on the skill tree, in the shop and on the phone. Skills keep the exact amount and badges compare it as it is; badge limits did not change. The price book (skill-tree/price-book.json, written by the PC only) gives repeated things one fixed price: an entry holds the levels and learns the time from the average of the last five real times answered at claim. A routine joins at its first claim; anything else claimed three times under the same words joins by itself. A quest Gangsta drafts with exactly the same words as an entry takes the entry's rating; half the words only rides along for the card to ask about (the card line comes in phase 3). When an entry has new real times, the cheap model looks at it at most once a day and may lower a level by one, never raise one, and says nothing. Backend only so far for the book: list, match, add, change and delete calls exist; its window comes with the one quest window in phase 3."
+    },
     {
       "item": "Claiming a quest asks how long it really took",
       "detail": "Phase 1 of a quest rework. Every Claim button on the PC (the skill tree, the Tasks page, the calendar, the Command Post, the task editor) and on the phone opens one question first: how long did it really take? It offers a bit less than the plan, the plan and half again, his own time (H:MM or minutes) and Skip; closing it claims nothing. When the real time is longer than planned and the formula prices it higher, a second step offers to be paid for the real time instead of the plan (ClaimQuestRewardTimed; the server prices it again, a shorter time never lowers the pay, a quest priced before the formula is never re-priced). A routine is not asked, because a period's sessions are separate starts. The answer is kept on the quest (quest_actual_minutes) and in the calibration log; a price already paid never changes. The phone's quest.claim tap carries minutes and pay_real through the satellite to the PC; an older phone sends neither and claims for the plan. Every prompt that rates a quest (Build with Gangsta, the skill's suggestions, a task made into a quest, the skill coach, and the main chat's create_quest) now carries his finished quests that are most like it: the last five of the same skill plus up to five with a similar name, each with the planned and the real time, as references rather than rules. Gangsta also gives one short reason for the time and each level, shown folded under \"Why these levels\" on its quest cards and suggestions. The chat can show a claim card (claim_quest): the time question and the Claim button are in the card, and nothing is paid until he presses it; the phone's chat draws no quest cards yet, so out there the tool says to press Claim on the quest."
