@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-11-30.1"
+    "docVersion": "2026-11-30.2"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -202,8 +202,8 @@
       "detail": "A public, read-only description of the system, served by the always-on process and updated in the same commit as each change."
     },
     {
-      "item": "Quest rework, phases 4 and 5",
-      "detail": "The quest cards (skill colour, WP badge, time and count pills, Log and Claim at the bottom, the parts folded inside), then habits."
+      "item": "Quest rework, phase 5",
+      "detail": "Habits: a tick can pay WP, set in Settings (0 by default)."
     }
   ],
   "roadmap": [
@@ -238,8 +238,12 @@
   },
   "latestUpdates": [
     {
+      "item": "New quest cards",
+      "detail": "Phase 4 of the quest rework. Quest cards on the PC (a skill's quest list, the quests on a path step, and This Week's Quests) and on the phone (the skill tree, the path and Home) share one design: tinted with the skill's colour, a gold WP badge, a tier pill, the type, a time pill and, for a counted quest, a count pill and a progress bar; the parts fold behind a toggle in the same row as the Step picker (each with its time, three levels and WP); Log and Claim sit at the bottom of the card so they line up across a row. Claim still asks how long it really took; a quest done once logs itself after that answer. Card rules live in one helper on each side with its own tests."
+    },
+    {
       "item": "One quest window, and quests made of parts",
-      "detail": "Phase 3 of the quest rework. Every add-quest button on the PC (the skill tree rail, a skill's New quest, a path step's Add quest, the pencil on a suggestion) opens one centred window, and on the phone one quest sheet replaces the five forms (new quest, path step, path New quest, suggestion edit, the Plan page; Log progress uses it in log mode). Both have a Gangsta tab, first and open by default (write one sentence, Build it, and Gangsta's quest shows as a compact card; pressing any line opens that field), and a Fill it in myself tab: name, where, type, and the work as parts. A quest can be made of parts, each with its own time, levels and start bonus; the parts only explain and price the quest, which is still claimed once. At most one part is counted: it is logged once a time and the quest's target is its count. Starts warm up: the first start pays the full start bonus, a start within 2 hours of the one before is one Resistance level lower, a start after a longer break is full again. The price shown counts later starts as warm; the claim prices them again from the real log times (never less than shown), and a counted quest shows how much it can pay at most. A phone log tap carries the time it was made. One plain part is stored as a plain quest, priced as before. Gangsta makes parts only when the stretches clearly differ. Each part shows one of 80 hand-written sentences that explain its three levels, with the pieces coloured like the level rows. The price book line is one small line (sure: From your price book, not this?; unsure: Like this one? use it). New phone route /phone/v1/quest/draft. Go, the PC and the phone are checked against the same parts cases, worked out apart by a script."
+      "detail": "Phase 3 of the quest rework. Every add-quest button on the PC (the skill tree rail, a skill's New quest, a path step's Add quest, the pencil on a suggestion) opens one centred window, and on the phone one quest sheet replaces the five forms (new quest, path step, path New quest, suggestion edit, the Plan page; Log progress uses it in log mode). Both have a Gangsta tab, first and open by default (write one sentence, Build it, and Gangsta's quest shows as a compact card; pressing any line opens that field), and a Fill it in myself tab: name, where, type, and the work as parts. A quest can be made of parts, each with its own time, levels and start bonus; the parts only explain and price the quest, which is still claimed once. At most one part is counted: it is logged once a time and the quest's target is its count. A counted part's price is fixed when the quest is made: the first time pays the full start bonus, every other time the bonus one Resistance level lower, whenever and however far apart the logs are. One plain part is stored as a plain quest, priced as before. Gangsta makes parts only when the stretches clearly differ. Each part shows one of 80 hand-written sentences that explain its three levels, with the pieces coloured like the level rows. The price book line is one small line (sure: From your price book, not this?; unsure: Like this one? use it). New phone route /phone/v1/quest/draft. Go, the PC and the phone are checked against the same parts cases, worked out apart by a script."
     },
     {
       "item": "WP is paid by the hour, with a pocket and a price book",
