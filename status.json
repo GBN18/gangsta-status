@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-11-26.2"
+    "docVersion": "2026-11-29.1"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -204,6 +204,10 @@
   ],
   "roadmap": [
     {
+      "item": "The quest rework, phases 2 to 5",
+      "why": "Agreed with the owner in drafts before any code: phase 2 replaces the WP formula with pay-by-the-hour (an easy hour about 2 WP, heavier minutes for hard thinking or effort, a start bonus only from moderate resistance up), keeps WP in 0.05 steps with a pocket so the spendable balance stays whole, adds a price book for repeated things, and makes type modifiers a percentage; phase 3 is one quest window for every add button with a Gangsta tab first and parts that only explain a quest (it is claimed once, one counted part per quest, a warm-up rule for starts close together); phase 4 restyles the quest cards; phase 5 links habits as requirements. Each phase ships on the PC and the phone before the next starts."
+    },
+    {
       "item": "Review the areas listed in notCovered",
       "why": "Two review passes have found real bugs in every class they examined. The unexamined areas are not evidence of health."
     },
@@ -229,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Claiming a quest asks how long it really took",
+      "detail": "Phase 1 of a quest rework. Every Claim button on the PC (the skill tree, the Tasks page, the calendar, the Command Post, the task editor) and on the phone opens one question first: how long did it really take? It offers a bit less than the plan, the plan and half again, his own time (H:MM or minutes) and Skip; closing it claims nothing. When the real time is longer than planned and the formula prices it higher, a second step offers to be paid for the real time instead of the plan (ClaimQuestRewardTimed; the server prices it again, a shorter time never lowers the pay, a quest priced before the formula is never re-priced). A routine is not asked, because a period's sessions are separate starts. The answer is kept on the quest (quest_actual_minutes) and in the calibration log; a price already paid never changes. The phone's quest.claim tap carries minutes and pay_real through the satellite to the PC; an older phone sends neither and claims for the plan. Every prompt that rates a quest (Build with Gangsta, the skill's suggestions, a task made into a quest, the skill coach, and the main chat's create_quest) now carries his finished quests that are most like it: the last five of the same skill plus up to five with a similar name, each with the planned and the real time, as references rather than rules. Gangsta also gives one short reason for the time and each level, shown folded under \"Why these levels\" on its quest cards and suggestions. The chat can show a claim card (claim_quest): the time question and the Claim button are in the card, and nothing is paid until he presses it; the phone's chat draws no quest cards yet, so out there the tool says to press Claim on the quest."
+    },
     {
       "item": "Phone cart: the item editor opened empty; fixed",
       "detail": "The owner's screenshot, 2026-11-26. The phone's cart item editor showed only its title, the on-the-list count and SAVE: no name, no fields, no Delete. The row holding the count had an empty spacer that took the whole height of the window, which left the fields 0 pixels high. The spacer has no height now and every field shows again. A new test measures the fields' height, so this cannot come back unseen."
