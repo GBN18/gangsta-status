@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-01.1"
+    "docVersion": "2026-12-01.2"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone Deals: a researched starter price list",
+      "detail": "The starter price list was too high by 200 to 1,950 shekels. It is now set from an Israeli used-iPhone value table (a perfect phone at 256GB, less about 10% for a normal one) checked against the asking prices of 113 Tel Aviv listings: resale is what a normal used phone sells for, and buy-below is resale less 300. Samsung rests on few listings; the newest iPhone is left to the model's estimate. Titles now read the Air model in Hebrew and English."
+    },
     {
       "item": "Phone Deals: search switches, page 2 only when needed, cost table",
       "detail": "Each search term in the tool's Settings has a checkbox: unchecked terms stay in the list and are not searched. Page 2 of a search is read only when page 1 had nothing already seen (results come newest first), with a switch to read every page; this saves about half the credits. The Settings tab shows what the chosen terms, interval, pages and hours cost a day, a week and a month, in credits and in dollars at the small credit pack, as a range from a quiet day to every page read."
