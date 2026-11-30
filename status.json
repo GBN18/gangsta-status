@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-11-30.2"
+    "docVersion": "2026-11-30.3"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -200,10 +200,6 @@
     {
       "item": "This status board",
       "detail": "A public, read-only description of the system, served by the always-on process and updated in the same commit as each change."
-    },
-    {
-      "item": "Quest rework, phase 5",
-      "detail": "Habits: a tick can pay WP, set in Settings (0 by default)."
     }
   ],
   "roadmap": [
@@ -237,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Habits can pay WP",
+      "detail": "Phase 5, the last of the quest rework. Each daily habit has its own WP value, 0 by default, set in one list in Settings on the PC, and may be linked to a skill so its WP also counts for that skill's badges. A tick pays it, on any day from the day the value was set (older ticks never pay, so giving a habit a value does not pay for years of history); unticking gives back exactly what that tick paid, never taking the balance below 0 and never taking a badge away. Paying does not hang on any one screen: after every tick at the desk and every phone note change the PC folds, it compares the ticked days with the ticks already paid and pays or gives back the difference, so a tick seen twice pays once. A quick popup shows the WP when a habit is ticked on the PC or the phone. Which habits were ticked is never shown on the Crew board."
+    },
     {
       "item": "New quest cards",
       "detail": "Phase 4 of the quest rework. Quest cards on the PC (a skill's quest list, the quests on a path step, and This Week's Quests) and on the phone (the skill tree, the path and Home) share one design: tinted with the skill's colour, a gold WP badge, a tier pill, the type, a time pill and, for a counted quest, a count pill and a progress bar; the parts fold behind a toggle in the same row as the Step picker (each with its time, three levels and WP); Log and Claim sit at the bottom of the card so they line up across a row. Claim still asks how long it really took; a quest done once logs itself after that answer. Card rules live in one helper on each side with its own tests."
