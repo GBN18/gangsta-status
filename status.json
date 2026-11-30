@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-01.2"
+    "docVersion": "2026-12-01.3"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone Deals: an alert radius, and the real posting time",
+      "detail": "The search turned out to return listings from all over the country (only 4 of 22 in one look were in Tel Aviv). The search still keeps them all, but a new alert radius decides what is sent: a deal's distance comes from its own spot in the full listing it already reads (no extra credit), and a deal farther than the alert radius stays on the page marked too far. The page and each sent line now show when the seller posted the listing, not when the tool found it, and the distance."
+    },
     {
       "item": "Phone Deals: a researched starter price list",
       "detail": "The starter price list was too high by 200 to 1,950 shekels. It is now set from an Israeli used-iPhone value table (a perfect phone at 256GB, less about 10% for a normal one) checked against the asking prices of 113 Tel Aviv listings: resale is what a normal used phone sells for, and buy-below is resale less 300. Samsung rests on few listings; the newest iPhone is left to the model's estimate. Titles now read the Air model in Hebrew and English."
