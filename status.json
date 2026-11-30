@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-11-30.3"
+    "docVersion": "2026-11-30.4"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone Deals, a removable tool",
+      "detail": "A new Games > Tools module for flipping used phones. The always-on process searches Marketplace listings around Tel Aviv through a paid listings API (its key is a hosting variable, never synced), every few minutes in his hours, newest first and two pages deep, within a daily credit limit. Every listing is kept by its id with first and last seen and its price changes. Titles are read by rules in Hebrew and English (model and storage); wanted ads, accessories and other currencies are skipped; only a phone cheap enough to maybe be a deal gets its full description and a read by the cheap model (condition, damage, battery, locked or for parts). The value comes from his own price list (a starter list of estimates he checks), less repairs for the damage found, travel and a risk buffer; a model not on the list is valued by the model's guess and needs twice the profit. A deal is sent once to his own linked chat on the Gangsta bot. The first look only learns what is already listed. The PC page shows the listings, his price list, the settings and a ledger of his flips. The tool plugs in through one hook file (synced folders, start, routes, Prompt Feed entries, model routing), so deleting its files removes it whole."
+    },
     {
       "item": "Habits can pay WP",
       "detail": "Phase 5, the last of the quest rework. Each daily habit has its own WP value, 0 by default, set in one list in Settings on the PC, and may be linked to a skill so its WP also counts for that skill's badges. A tick pays it, on any day from the day the value was set (older ticks never pay, so giving a habit a value does not pay for years of history); unticking gives back exactly what that tick paid, never taking the balance below 0 and never taking a badge away. Paying does not hang on any one screen: after every tick at the desk and every phone note change the PC folds, it compares the ticked days with the ticks already paid and pays or gives back the difference, so a tick seen twice pays once. A quick popup shows the WP when a habit is ticked on the PC or the phone. Which habits were ticked is never shown on the Crew board."
