@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-11-30.5"
+    "docVersion": "2026-12-01.1"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone Deals: search switches, page 2 only when needed, cost table",
+      "detail": "Each search term in the tool's Settings has a checkbox: unchecked terms stay in the list and are not searched. Page 2 of a search is read only when page 1 had nothing already seen (results come newest first), with a switch to read every page; this saves about half the credits. The Settings tab shows what the chosen terms, interval, pages and hours cost a day, a week and a month, in credits and in dollars at the small credit pack, as a range from a quiet day to every page read."
+    },
     {
       "item": "Phone Deals: one message per look, fresh listings only",
       "detail": "After the first real test: every deal of a look now goes out as one short list (best first, at most ten lines) instead of one message each; only listings posted in the last six hours are sent (older ones stay on the page, and when the search already shows the age no credit is spent reading them); a listing is valued at the lower of his list and the model's estimate, because a starter list that is too high made ordinary listings look like deals; the price list shows what each model is asked for around him (middle, low and high of the kept listings, with a note that asking prices are above sale prices) and the models seen that are not on his list; and Look now starts the look in the background and the page waits for it, instead of timing out while the look went on."
