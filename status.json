@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-01.5"
+    "docVersion": "2026-12-01.6"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -200,10 +200,6 @@
     {
       "item": "This status board",
       "detail": "A public, read-only description of the system, served by the always-on process and updated in the same commit as each change."
-    },
-    {
-      "item": "Addons: the phone side",
-      "detail": "The phone gets the same addon folders and switches, and Phone Deals gets its phone part (deals, look now, credits, prices, settings, flips)."
     }
   ],
   "roadmap": [
@@ -237,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Addons: the phone side, and Phone Deals on the phone",
+      "detail": "The phone app now has addons too. Each phone part lives in its own folder next to the app, which the build picks up by itself; an addon lists itself in a service file, and the app's core never names one. A new ADDONS page lists every addon with its big switch and a line saying whether it is on on the PC and on the phone; opening one shows its separate PC, phone and show-in-the-menu switches. An addon that is on on the phone and set to show in the menu gets its own tile in the menu row; one that is off on the phone has no tile and no page. Phone Deals is the first phone part, with everything the PC page has: the deals list (real posting time, distance, net profit, opens the listing), look now, the credits and the day, week and month cost, the price list, the settings and the flips ledger. Its changes work with the PC off: the always-on server holds a changed file beside the PC's copy without writing it, sends the change to the PC, and stops holding it when the PC's pushed copy has it. The addon kit gained this as a general door (phone sign-in check, held files, a change sent to the PC and folded by the addon), so the next addon with a phone part needs nothing new in the core. Alerts stay on the messenger bot."
+    },
     {
       "item": "Addons: every game and the code-editor alert moved into addon folders",
       "detail": "The six speech games and the alert that watches the code editor for an approval prompt are now addons, each in its own folder; nothing outside a folder names its game or tool. A game's own on and off is its addon switch (Your Games are the ones switched on, the library the ones off). Gangsta's core keeps only the WP side of a game (linked skill, WP per session, and a ledger line naming the game); a game's own scores, streak and history live in its own data store, which the core offers to every addon. Two games had a back-end part (card generation, and a voice coach and judge); those are now their own modules behind the addon kit, and their Prompt Feed entries come from the addons. The alert's watcher left the app's main process for its addon folder, loaded at start, and talks to its page through one bridge that only passes that addon's channels. All existing choices, scores and recorded takes were copied over before anything old was removed."
