@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-01.6"
+    "docVersion": "2026-12-01.7"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Addons stay cheap however many there are",
+      "detail": "Two changes so that adding addons never makes Gangsta slow to open. On the PC page only each addon's small description file loads with the app; an addon's own code is a separate file, loaded the first time its page, its card or its switch needs it, and then kept. And an addon's desktop-app part no longer decides by itself whether to run: it only sets itself up and offers a start and a stop, and the core starts it while its PC switch is on and stops it when the switch goes off, whether the switch was changed on the PC page or on the phone (the core watches the switch file). An addon that is off runs nothing. Nothing was removed: names, icons, switches, the menu entries, WP and game scores work as before."
+    },
     {
       "item": "Addons: the phone side, and Phone Deals on the phone",
       "detail": "The phone app now has addons too. Each phone part lives in its own folder next to the app, which the build picks up by itself; an addon lists itself in a service file, and the app's core never names one. A new ADDONS page lists every addon with its big switch and a line saying whether it is on on the PC and on the phone; opening one shows its separate PC, phone and show-in-the-menu switches. An addon that is on on the phone and set to show in the menu gets its own tile in the menu row; one that is off on the phone has no tile and no page. Phone Deals is the first phone part, with everything the PC page has: the deals list (real posting time, distance, net profit, opens the listing), look now, the credits and the day, week and month cost, the price list, the settings and the flips ledger. Its changes work with the PC off: the always-on server holds a changed file beside the PC's copy without writing it, sends the change to the PC, and stops holding it when the PC's pushed copy has it. The addon kit gained this as a general door (phone sign-in check, held files, a change sent to the PC and folded by the addon), so the next addon with a phone part needs nothing new in the core. Alerts stay on the messenger bot."
