@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-01.4"
+    "docVersion": "2026-12-01.5"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -202,8 +202,8 @@
       "detail": "A public, read-only description of the system, served by the always-on process and updated in the same commit as each change."
     },
     {
-      "item": "Addons: the games and the phone side",
-      "detail": "The games and the VS Code alert move into addon folders; the phone gets the same addon folders and switches, and Phone Deals gets its phone part (deals, look now, credits, prices, settings, flips)."
+      "item": "Addons: the phone side",
+      "detail": "The phone gets the same addon folders and switches, and Phone Deals gets its phone part (deals, look now, credits, prices, settings, flips)."
     }
   ],
   "roadmap": [
@@ -237,6 +237,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Addons: every game and the code-editor alert moved into addon folders",
+      "detail": "The six speech games and the alert that watches the code editor for an approval prompt are now addons, each in its own folder; nothing outside a folder names its game or tool. A game's own on and off is its addon switch (Your Games are the ones switched on, the library the ones off). Gangsta's core keeps only the WP side of a game (linked skill, WP per session, and a ledger line naming the game); a game's own scores, streak and history live in its own data store, which the core offers to every addon. Two games had a back-end part (card generation, and a voice coach and judge); those are now their own modules behind the addon kit, and their Prompt Feed entries come from the addons. The alert's watcher left the app's main process for its addon folder, loaded at start, and talks to its page through one bridge that only passes that addon's channels. All existing choices, scores and recorded takes were copied over before anything old was removed."
+    },
     {
       "item": "Addons: games and tools as removable folders",
       "detail": "The Games page is now Addons, with a Games and a Tools section. An addon lives in one folder per project (addons/<id>/: an addon.json, its PC page, and an optional Go part that is its own Go module and may use only a small addon kit, the one door into the core). Gangsta finds addons by itself: the page through the folders, the back-end through a generated import list that the build writes; deleting the folder removes the addon. Every addon has a PC switch and a phone switch, kept in one synced file so each side knows the other's state; the big switch on the card sets both, and the addon's settings set one. A checked addon appears in an Addons group in the All Pages menu and opens as its own page. The phone can already read and change the switches through the always-on server, which holds a change until the PC folds it. Phone Deals is the first addon; the games, the VS Code alert and the phone side follow."
