@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.6"
+    "docVersion": "2026-12-03.7"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Gangsta Test gets its own server",
+      "detail": "A second copy of the always-on server now runs next to the real one, as its own service in the same hosting project: the same code, deployed the same way, but with its own empty disk, its own new keys, and the test flavor, so its gates turn the real PC and phone away and the real server's gates turn Gangsta Test away. It has no AI keys, so tests cost no AI money, and none of the real server's outside connections. Gangsta Test on the PC points at it, and still checks the server's health page before sending it anything."
+    },
     {
       "item": "Gangsta Test gets its own browser extension",
       "detail": "A small script now makes a test copy of the browser extension, for Chrome and for Firefox, fresh from the real one each time so the two never drift apart: it talks only to Gangsta Test's own port, carries its own name and, for Firefox, its own add-on id, so the real extension and its signing stay as they are. The script refuses a copy that still points at the real Gangsta. Each copy goes into a separate browser profile, because both extensions would block the same tabs."
