@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-01.7"
+    "docVersion": "2026-12-02.1"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -33,7 +33,7 @@
       },
       {
         "name": "Phone",
-        "stack": "Native Android (Java), package name MainFrame, in a separate repository",
+        "stack": "Native Android (Java), app id com.gangsta.companion (com.example.mainframe until 2026-12), signed with a release key kept outside the repositories; code in a separate repository for now",
         "role": "A full client, not a viewer. It can create and change things offline.",
         "detail": "It talks only to the satellite, over one base URL, every route under /phone/v1 (about 51 of them), authenticated with one shared credential sent as a header."
       }
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The phone app gets its permanent id, and the phone moves to it once",
+      "detail": "The first step of the friends build. Android knows an app by its id and by the key that signed it, and neither may ever change once friends install it, so both are fixed now: the phone app is com.gangsta.companion, signed with a release key that lives outside the repositories and opens only on the owner's PC. Every build of the real app uses that key, and a build without it stops instead of signing with another key. A new id is a new, empty app, so the move happens inside the phone: the old app's last update offers 'Move to the new Gangsta app?', sends everything still queued, and hands its settings and its server link straight to the new app. Each side first checks the other's signing certificate, the new app accepts only into an empty app and only after a yes on screen, and the old app then stands down at once (no alarm, no blocking, no syncing) before it is switched off. Permissions are given by hand and only read back. Gangsta under any of its ids (old, real, the coming test copy) is never walled, counted or offered as a block target, on the phone or on the server."
+    },
     {
       "item": "Addons stay cheap however many there are",
       "detail": "Two changes so that adding addons never makes Gangsta slow to open. On the PC page only each addon's small description file loads with the app; an addon's own code is a separate file, loaded the first time its page, its card or its switch needs it, and then kept. And an addon's desktop-app part no longer decides by itself whether to run: it only sets itself up and offers a start and a stop, and the core starts it while its PC switch is on and stops it when the switch goes off, whether the switch was changed on the PC page or on the phone (the core watches the switch file). An addon that is off runs nothing. Nothing was removed: names, icons, switches, the menu entries, WP and game scores work as before."
