@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.5"
+    "docVersion": "2026-12-03.6"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Gangsta Test gets its own browser extension",
+      "detail": "A small script now makes a test copy of the browser extension, for Chrome and for Firefox, fresh from the real one each time so the two never drift apart: it talks only to Gangsta Test's own port, carries its own name and, for Firefox, its own add-on id, so the real extension and its signing stay as they are. The script refuses a copy that still points at the real Gangsta. Each copy goes into a separate browser profile, because both extensions would block the same tabs."
+    },
     {
       "item": "One release number, and two gates on the server",
       "detail": "The desktop app, the server and the phone app now share one release number, 1.0.0, kept in a single file; the phone's build reads the same file, so its version can only rise with it. Every call from the PC or the phone now says which app is calling, at which release, and for which Gangsta (the real one or Gangsta Test). The server checks two things before it answers: a caller of the other Gangsta is turned away with its own answer (421), and an app older than the oldest one still served is told to update (426). Apps from before this change send none of it and still pass, and the server's health page counts them. Neither answer ever costs a queued change: the phone keeps every change waiting on both, and the PC stops its sync and says on its Settings page why: please update, or this server belongs to the other Gangsta. Gangsta Test also looks at a server's public health page before it sends anything at all. The Settings page now compares the release number before the build time when it says who is behind. The rules are written down in a releases document."
