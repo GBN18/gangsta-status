@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.3"
+    "docVersion": "2026-12-03.4"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Gangsta Test: a second Gangsta on the same PC",
+      "detail": "New builds can now be tried in a separate app before they reach the real one. Gangsta Test is the same program with its own name, a gray icon and a TEST badge, its own data folder (which starts empty), its own ports and its own start-with-Windows entry, which is off. One small table of the two flavors is read by both the desktop shell and the back end, so a port or a folder name is written once. Three guards keep the two apart: the back end refuses to start as the test copy without a folder of its own or on the real one; every window asks the back end which Gangsta it is before its first call and stops with a red screen if it is the other one; and the browser receiver ignores a saved port that belongs to the other Gangsta. Each build now also checks that the packaged app answers as the right one. The test copy has no server, browser extension or phone app of its own yet."
+    },
     {
       "item": "One repository: the phone app moved in",
       "detail": "The phone app's code now lives in the same repository as the desktop app and the server, under android/, with its whole history; it used to live in a separate project with its own branch, which is kept, frozen. One change can now touch the PC, the server and the phone in one commit. Each addon is one folder again: its phone part moved next to its other parts. The phone's tests read the server's own test cases (prices, routines, the recurring-day calendar) instead of keeping copies that could drift. And the server is rebuilt only when something it is built from changes: a commit that touches only the phone, the docs or this board no longer restarts it, so the served copy of this board catches up at the next real deploy."
