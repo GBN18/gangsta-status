@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.9"
+    "docVersion": "2026-12-03.10"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Gangsta Test on the phone",
+      "detail": "The phone code now builds two apps from one source: Gangsta, and Gangsta Test with its own app id, its own name, a gray icon and its own server, which it starts paired with. It sits next to the real app on the same phone, and like any fresh install nothing in it can wall the phone or ring until it is switched on. Every call it makes says it is the test app, so the real server turns it away and the test server turns the real app away. Also fixed: the first snapshot on the owner's PC failed on a file the browser engine held half-locked; such a file is now skipped instead of stopping the snapshot."
+    },
     {
       "item": "An older desktop app keeps what a newer server sends it",
       "detail": "When the always-on server is newer than the desktop app, it can send things the app does not understand yet. Those used to be dropped, one kind after its exactly-once record had already claimed it, so not even a later version could apply it. Now they are kept whole in a local file that never syncs, with a note that says so, and the first newer version of the app applies them by itself."
