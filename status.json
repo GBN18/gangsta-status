@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.25"
+    "docVersion": "2026-12-03.26"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -27,7 +27,7 @@
       },
       {
         "name": "Server",
-        "stack": "The SAME Go binary, built from the same source, running on Railway in one of two modes: the single-user satellite (the live server today) or the router, a public front door with one satellite process per account behind it (on the test server now; the live server moves to it in place, after a backup).",
+        "stack": "The SAME Go binary, built from the same source, running on Railway as a router: a public front door with one satellite process per account behind it. The live server moved to it in place on 2026-12-03, after a backup; the single-user mode still exists and is one setting away.",
         "role": "Answers each account's phone while that account's desktop is closed, which is most of the day.",
         "detail": "Each account's process holds a synced copy of that account's state and may change it, but its copy is not the truth: the account's PC overwrites it. Every change it makes is also queued as an operation for the PC to replay. The router holds no account data at all, only the list of accounts and hashed device keys."
       },
@@ -212,7 +212,7 @@
   "inDevelopment": [
     {
       "item": "Accounts for a few friends",
-      "detail": "The server can run as a router: one public door, one process per account, device keys, limits, owner alerts, no prompts kept. It runs on the test server now; the live server switches over in place once its data is backed up."
+      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Next: sign-in for friends, then the server owning the data."
     },
     {
       "item": "This status board",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The live server now holds accounts",
+      "detail": "The always-on server moved to the new layout in place: its data became the owner's account behind the new front door, and the keys the owner's desktop app and phone already used became that account's device keys, so neither had to change anything. A full copy of the data was taken to the owner's computer first and checked. Afterwards the same files were there, the desktop app and the phone went on working, and the Crew board and its reminders kept running. Going back to the old layout is one setting, with no login to the server needed."
+    },
     {
       "item": "Server backups land on each account's own computer",
       "detail": "The server's host keeps disk backups only on paid plans, so the copies now go the other way: once a day each desktop app pulls an archive of its own account's server folder and keeps the last seven, and the settings page shows the last one with a button to take one now. Nobody's copy lands on anyone else's computer. The owner can put an archive back into one account; it is unpacked and checked before anything is replaced, and the folder it replaces is kept aside. There is also a way back from the new server layout to the old one without logging in to the server."
