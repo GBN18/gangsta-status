@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.7"
+    "docVersion": "2026-12-03.8"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Server deploys are approved by a script, only for known commits",
+      "detail": "The hosting service asks for a manual approval on every push to the two servers. A small script now gives that approval through the host's own interface, and only for deploys of commits that are already on the main branch of this repository: a commit nobody here made stays waiting. The host then applies its own rule about which files changed, so a push that touches only documents is still skipped and restarts nothing."
+    },
     {
       "item": "Gangsta Test gets its own server",
       "detail": "A second copy of the always-on server now runs next to the real one, as its own service in the same hosting project: the same code, deployed the same way, but with its own empty disk, its own new keys, and the test flavor, so its gates turn the real PC and phone away and the real server's gates turn Gangsta Test away. It has no AI keys, so tests cost no AI money, and none of the real server's outside connections. Gangsta Test on the PC points at it, and still checks the server's health page before sending it anything."
