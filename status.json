@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.29"
+    "docVersion": "2026-12-03.30"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The test copy's browser port turns web pages away",
+      "detail": "The browser extension reports tabs and reads the block list through a small port on the computer, and any web page could ask that port too. In the test copy every request that comes from a web page is now refused with a plain answer, while the extension itself always gets through, so the block list cannot be read and visits cannot be made up by a site. The answer to a refused page is deliberately not something the extension could mistake for an empty block list. The real app keeps the old way until the owner has tried the test copy with his own browsers."
+    },
     {
       "item": "The test copy's local server now needs a key",
       "detail": "The desktop app's own server on the computer used to answer any web page open in a browser there. In the test copy it now picks a new port every time it starts, with a random key that only its own windows are given, and it refuses every call without that key; a web page is never allowed to read its answers. Refused calls are noted in its log at most once a minute. The real app keeps the old way until the owner has tried the test copy with his own browsers."
