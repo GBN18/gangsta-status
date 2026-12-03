@@ -10,12 +10,12 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.27"
+    "docVersion": "2026-12-03.28"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
     "shape": "Three programs sharing one state per account, with a strict rule about who may write what.",
-    "notAProduct": "Not a public product. The server can hold several accounts: a router in front, and one process per account behind it, each with its own folder, device keys and limits. There is no sign-up yet; the owner makes the accounts."
+    "notAProduct": "Not a public product. The server can hold several accounts: a router in front, and one process per account behind it, each with its own folder, device keys and limits. There is no public sign-up: the owner makes each account and gives the friend a short code to type in once per device."
   },
   "architecture": {
     "machines": [
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Joining an account with a code (server side)",
+      "detail": "The server side of joining is in place. The owner makes an account and a short invite code that works once within seven days; the friend's app sends the code once and gets its own device key, which the server keeps only as a hash. A joined device can show a ten-minute code that adds another device of the same person, list the account's devices, remove one, or sign itself out. A device whose key was ended gets one clear answer saying why, and only that answer will ever make an app sign itself out: a paused account, or a server that lost its account list, gets a different answer, so nothing is wiped by mistake. Until the server keeps the data itself, an account takes one computer at a time, and a new computer cannot join an account whose data came from another one, because the computer's sync would otherwise remove the server's copy. Wrong codes shut an address out after twenty tries, and three hundred from everywhere in an hour pause joining for a quarter of an hour and tell the owner. The apps' side comes next."
+    },
     {
       "item": "The live server now holds accounts",
       "detail": "The always-on server moved to the new layout in place: its data became the owner's account behind the new front door, and the keys the owner's desktop app and phone already used became that account's device keys, so neither had to change anything. A full copy of the data was taken to the owner's computer first and checked. Afterwards the same files were there, the desktop app and the phone went on working, and the Crew board and its reminders kept running. Going back to the old layout is one setting, with no login to the server needed."
