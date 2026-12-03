@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.17"
+    "docVersion": "2026-12-03.18"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The server takes only what is its to take, and fetches only the public internet",
+      "detail": "The desktop app may now send files only into the folders that are meant to travel; anything else, such as the server's own logs or the Crew board's files, is refused, and the server's list of files shows only those folders. And when the server fetches an address someone typed, such as a link preview, an icon picture or a channel page, it may reach only the public internet, never the server's own machine, its private network or the cloud's internal address. A test lists the few fixed services that may be called without that check, so a new fetch cannot slip past it."
+    },
     {
       "item": "Managing accounts on the shared server",
       "detail": "The server in its new mode has a small set of management actions for its owner: make an account, hand out a device key (shown once), take a key back, change an account's time zone, pause, restart or delete an account. They need their own admin key, and an address that keeps guessing it is shut out. They show only names, devices, sizes and whether each account is running, never anything inside an account. A deleted account's files are set aside, not served. A small script on the owner's computer drives them."
