@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.14"
+    "docVersion": "2026-12-03.15"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "One server process per account (second part)",
+      "detail": "The server can now run in a new mode where it holds a list of accounts and keeps one process running for each, every one in its own folder with its own random keys. A process that crashes is started again after a short wait that grows each time. Such a process gets only the settings it needs, never the server's own. The first start in this mode can take over the data of the single-user server as the owner's account, so the owner's devices keep working unchanged. Nothing runs in this mode yet; it is tried on the test server first."
+    },
     {
       "item": "One server process per account (first part)",
       "detail": "The server can now run as one account's helper process behind a front door that is still to come. Such a process listens only inside the machine, answers only requests marked for its own account, finishes chat replies in flight before it stops, keeps the focus warden off until its owner turns it on, and has no Crew board unless the front door gives it one. The server that runs today is not changed by any of this; a test checks that."
