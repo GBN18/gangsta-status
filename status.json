@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.12"
+    "docVersion": "2026-12-03.13"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The server's own files are guarded",
+      "detail": "The always-on server keeps a few files of its own, such as the queue of changes waiting for the desktop app. They were written in a way a crash could tear, and a torn file was read as an empty one, so the next save made the loss real. Now every save goes through a temporary file and a rename and keeps a copy of the last good version; a file that cannot be read is moved aside under a new name, never overwritten, and the last good copy is loaded instead. The code that starts and stops child processes is now shared, ready for one process per account."
+    },
     {
       "item": "The phone app tells friends when an update is out",
       "detail": "A release build of the phone app now looks once a day, and at once when the server says the app is too old, for a newer release in the public download repository. When one exists, a banner on every tab offers it, and a tap opens the download in the browser; the app needs no permission to install anything. It only ever opens a link into that repository. The owner's daily builds and the test app never ask, so no test reaches the network."
