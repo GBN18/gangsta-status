@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.31"
+    "docVersion": "2026-12-03.32"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The test copy can join an account with a code (behind the scenes)",
+      "detail": "The desktop app's test copy can now turn a code into its own device key: it asks the test server once, keeps the key encrypted for the signed-in Windows user in a file that is never synced, and then signs every call to the server with it; a copy linked the old way still uses its old link. It refuses to join when its folder already holds someone's data with no account named on it, and it never talks to the other copy's server. Checking that a folder holds data now ignores the empty files every fresh start writes, or a brand-new computer could never join. The screens for this come next."
+    },
     {
       "item": "The test copy says so when another Windows user runs it",
       "detail": "Only one copy of the app can own the browser port on a computer. A second Windows user's copy used to start without browser tracking or website blocks and say nothing. The test copy now checks the port once at start, waits a few seconds for a copy that is just closing, and if the port stays taken it says plainly that it is already running for another Windows user, or that another program uses the port, and quits. The real app keeps the old way until the owner has tried the test copy."
