@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.30"
+    "docVersion": "2026-12-03.31"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The test copy says so when another Windows user runs it",
+      "detail": "Only one copy of the app can own the browser port on a computer. A second Windows user's copy used to start without browser tracking or website blocks and say nothing. The test copy now checks the port once at start, waits a few seconds for a copy that is just closing, and if the port stays taken it says plainly that it is already running for another Windows user, or that another program uses the port, and quits. The real app keeps the old way until the owner has tried the test copy."
+    },
     {
       "item": "The test copy's browser port turns web pages away",
       "detail": "The browser extension reports tabs and reads the block list through a small port on the computer, and any web page could ask that port too. In the test copy every request that comes from a web page is now refused with a plain answer, while the extension itself always gets through, so the block list cannot be read and visits cannot be made up by a site. The answer to a refused page is deliberately not something the extension could mistake for an empty block list. The real app keeps the old way until the owner has tried the test copy with his own browsers."
