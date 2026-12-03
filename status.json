@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.16"
+    "docVersion": "2026-12-03.17"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Managing accounts on the shared server",
+      "detail": "The server in its new mode has a small set of management actions for its owner: make an account, hand out a device key (shown once), take a key back, change an account's time zone, pause, restart or delete an account. They need their own admin key, and an address that keeps guessing it is shut out. They show only names, devices, sizes and whether each account is running, never anything inside an account. A deleted account's files are set aside, not served. A small script on the owner's computer drives them."
+    },
     {
       "item": "One server process per account (the front door)",
       "detail": "In the new mode, one front door now takes every request and passes it to the right account by the device's own key, never by the address asked for. Whatever a device claims about who it is gets removed first. A phone's key opens only the phone's part, so a phone can never overwrite the desktop app's data. A key that was taken back gets a clear 'revoked' answer, and an address that keeps trying keys that do not exist is shut out for fifteen minutes. Long chat replies still stream through as they are written."
