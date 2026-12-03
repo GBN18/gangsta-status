@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.34"
+    "docVersion": "2026-12-03.35"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The test phone app joins with a code, and clears itself only when removed",
+      "detail": "The phone app's test copy now starts with a join screen: one box for a code, from the person who invited you or from Add a device on the computer, and no computer is needed. Its key is kept out of Android's cloud backup and phone-to-phone transfer. Settings has an Account section with the devices, Remove, Add a device and Sign out. Only one answer from the server clears the phone: that this device's key was ended. Then the app clears its data and lifts every block it had put up, and the join screen says why. A key the server does not know, a server error, a paused account or no network never clear anything or lift a block. The real phone app is not changed."
+    },
     {
       "item": "The test copy can sign out, and knows when it was removed",
       "detail": "Sign out on the test copy's Account card asks once more, ends the computer's key on the server and on the computer, and starts the app again; at that start the copy's data folder is moved aside, never deleted, before anything opens it. If the server answers that the computer was removed, or that the account was closed, the copy says so and does the same. If the server only fails to recognise the key, nothing is removed: after three such answers in a row the card offers to join again with a new code for the same account, and the old key is replaced only if that works. A paused account is never taken for a sign-out."
