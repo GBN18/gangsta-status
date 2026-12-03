@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.22"
+    "docVersion": "2026-12-03.23"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Each account has its own time zone",
+      "detail": "On a server that holds accounts, each account now keeps its own time zone, and its process counts 'today' in it, so the day turns at the right hour for each person. The desktop app shows a Time zone field in the server card, only when the server holds accounts; it suggests the computer's own zone and saves with one click, after which the server restarts that account in the new zone. The owner can set it too."
+    },
     {
       "item": "The board describes a server that can hold accounts",
       "detail": "This board no longer says there is only one user: it describes the server as a front door with one process per account behind it, and the rules that keep accounts apart. It names no person. The server's public health answer now says only that it is alive and which edition and release it is; the rest moved to the owner's admin list."
