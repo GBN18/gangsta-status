@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.20"
+    "docVersion": "2026-12-03.21"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The server keeps no copy of what is said to the AI",
+      "detail": "The always-on server used to keep a diagnostic file with the last five hundred AI calls in full, including the words sent and the answers. It no longer writes it, and deletes the old file when it starts. What it still keeps, in memory only and for the last fifty calls, is the shape of each call: the steps, how long each took, which model and how much text went in and out, so the desktop app can still show how a reply from the phone was produced. The spending record is unchanged."
+    },
     {
       "item": "The owner hears when something goes wrong on the shared server",
       "detail": "In the new mode the server tells its owner, in a short chat message, when an account's process stopped and had to be started again, when it keeps stopping, when a file was found broken and set aside, when an account grows past its storage limit, and when AI calls fail or a budget runs out. Each kind is told at most once an hour per account, and one account cannot send alerts in another's name. The server's log lines no longer contain any message text, app names or tool answers; a test reads the code to keep it that way."
