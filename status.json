@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.19"
+    "docVersion": "2026-12-03.20"
   },
   "overview": {
     "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
@@ -233,6 +233,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The owner hears when something goes wrong on the shared server",
+      "detail": "In the new mode the server tells its owner, in a short chat message, when an account's process stopped and had to be started again, when it keeps stopping, when a file was found broken and set aside, when an account grows past its storage limit, and when AI calls fail or a budget runs out. Each kind is told at most once an hour per account, and one account cannot send alerts in another's name. The server's log lines no longer contain any message text, app names or tool answers; a test reads the code to keep it that way."
+    },
     {
       "item": "Fair limits on the shared server",
       "detail": "In the new mode each device may send a large burst of requests, enough for a first full copy, and after that a steady ten a second; past that it is asked to wait. A single request may not be larger than 40 MB. Every account except the owner's has a monthly AI budget of five dollars; once it is used up, the AI features of that account say so and stop until the next month. Each account's storage is measured every hour, and the owner hears about any account past one gigabyte, without anything being refused."
