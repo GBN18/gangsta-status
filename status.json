@@ -10,12 +10,12 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.21"
+    "docVersion": "2026-12-03.22"
   },
   "overview": {
-    "whatItIs": "A single-user productivity and self-discipline companion. One person's own desktop app, their own phone, and a small always-on cloud process that stands in for the desktop while it is asleep.",
-    "shape": "Three programs sharing one state, with a strict rule about who may write what.",
-    "notAProduct": "There are no other users, no accounts and no multi-tenancy. Anything that assumes a user table, sign-up, or per-tenant isolation does not apply."
+    "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
+    "shape": "Three programs sharing one state per account, with a strict rule about who may write what.",
+    "notAProduct": "Not a public product. The server can hold several accounts: a router in front, and one process per account behind it, each with its own folder, device keys and limits. There is no sign-up yet; the owner makes the accounts."
   },
   "architecture": {
     "machines": [
@@ -26,20 +26,20 @@
         "detail": "The Go process listens on 127.0.0.1 only. The renderer talks to it over a local HTTP RPC surface of about 442 methods. Nothing from the internet can reach it."
       },
       {
-        "name": "Satellite",
-        "stack": "The SAME Go binary, built from the same source, running on Railway with satelliteMode = true",
-        "role": "Answers the phone while the desktop is closed, which is most of the day.",
-        "detail": "It holds a synced copy of the state and may change it, but its copy is not the truth: the PC overwrites it. Every change it makes is also queued as an operation for the PC to replay."
+        "name": "Server",
+        "stack": "The SAME Go binary, built from the same source, running on Railway in one of two modes: the single-user satellite (the live server today) or the router, a public front door with one satellite process per account behind it (on the test server now; the live server moves to it in place, after a backup).",
+        "role": "Answers each account's phone while that account's desktop is closed, which is most of the day.",
+        "detail": "Each account's process holds a synced copy of that account's state and may change it, but its copy is not the truth: the account's PC overwrites it. Every change it makes is also queued as an operation for the PC to replay. The router holds no account data at all, only the list of accounts and hashed device keys."
       },
       {
         "name": "Phone",
         "stack": "Native Android (Java), app id com.gangsta.companion (com.example.mainframe until 2026-12), signed with a release key kept outside the repositories; code in the same repository (android/)",
         "role": "A full client, not a viewer. It can create and change things offline.",
-        "detail": "It talks only to the satellite, over one base URL, every route under /phone/v1 (about 51 of them), authenticated with one shared credential sent as a header."
+        "detail": "It talks only to the server, over one base URL, every route under /phone/v1 (about 51 of them), authenticated with its own device key sent as a header."
       }
     ],
     "howStateMoves": {
-      "ownership": "The PC owns the files. The satellite owns nothing permanently.",
+      "ownership": "The PC owns the files, per account. The server owns nothing permanently.",
       "pcToSatellite": "The PC pushes changed files by hash difference. A full push at most every 5 minutes; the relay folders every heartbeat.",
       "satelliteToPc": "The satellite never gets to keep a change. It applies it to its own copy so the phone sees it at once, and queues an operation describing it. The PC pulls those operations and replays them through the same functions the desktop uses, then pushes the result back over the satellite's copy.",
       "cadence": {
@@ -74,7 +74,8 @@
         "phone-app-categories.json",
         "phone-app-groups.json"
       ],
-      "notSynced": "Settings, which hold credentials, are never sent over the sync channel. Practice media is kept local on purpose."
+      "notSynced": "Settings, which hold credentials, are never sent over the sync channel. Practice media is kept local on purpose.",
+      "perAccount": "Behind the router every account's files live in their own folder, laid out like the single-user server's; the router keeps only the account list, hashed device keys, AI limits and folder sizes."
     },
     "dependencies": {
       "goThirdParty": "None. The Go backend has an empty require block and uses only the standard library.",
@@ -139,6 +140,18 @@
     {
       "rule": "A commitment or rule is broken only when the owner says so. Nothing reads activity, focus time, block rules or the warden to decide it.",
       "because": "The owner asked for this explicitly: there can be a good reason to break a promise, and only the owner knows it. A fine written by a machine is not a fine anyone agreed to."
+    },
+    {
+      "rule": "The router routes by device key, never by path, and removes every identity header a client sends before it adds its own.",
+      "because": "Addons mount their own paths with the desktop's key, so a path says nothing about whose request it is; and a header a client can set is a claim, not a fact."
+    },
+    {
+      "rule": "An account's process listens only on 127.0.0.1, starts with an allow-list of settings, and answers only requests marked for its own account.",
+      "because": "Several accounts share one machine. No process may reach another account, or be reached as one."
+    },
+    {
+      "rule": "No admin route reads a file inside an account's folder.",
+      "because": "The owner runs the server, but what is inside an account belongs to that account. Admin answers carry names, devices, sizes and process state only."
     }
   ],
   "features": {
@@ -198,11 +211,19 @@
   },
   "inDevelopment": [
     {
+      "item": "Accounts for a few friends",
+      "detail": "The server can run as a router: one public door, one process per account, device keys, limits, owner alerts, no prompts kept. It runs on the test server now; the live server switches over in place once its data is backed up."
+    },
+    {
       "item": "This status board",
       "detail": "A public, read-only description of the system, served by the always-on process and updated in the same commit as each change."
     }
   ],
   "roadmap": [
+    {
+      "item": "The friends build",
+      "why": "The owner's choice: a build a few friends can install, each with an account on the same server. Ten phases: one repository and a release line, the shared server, sign-in, then the server owning the data, and onward."
+    },
     {
       "item": "The quest rework, phases 2 to 5",
       "why": "Agreed with the owner in drafts before any code: phase 2 replaces the WP formula with pay-by-the-hour (an easy hour about 2 WP, heavier minutes for hard thinking or effort, a start bonus only from moderate resistance up), keeps WP in 0.05 steps with a pocket so the spendable balance stays whole, adds a price book for repeated things, and makes type modifiers a percentage; phase 3 is one quest window for every add button with a Gangsta tab first and parts that only explain a quest (it is claimed once, one counted part per quest, a warm-up rule for starts close together); phase 4 restyles the quest cards; phase 5 links habits as requirements. Each phase ships on the PC and the phone before the next starts."
@@ -225,7 +246,7 @@
     "suggestionsThatWillNotFit": [
       "Adding a database, an ORM or a migrations framework — the state is plain JSON files on purpose",
       "Adding a Go dependency — there are currently none",
-      "Multi-user features, accounts, sign-up or sharing — there is one user and no server-side identity",
+      "Server features that read across accounts or mix one account's data into another's: every account is its own process and folder",
       "Anything that asks the cloud process to be the permanent owner of state",
       "Anything that makes the phone depend on a round trip to show a change",
       "Replacing the local RPC with a public API — the desktop backend binds to loopback deliberately",
@@ -233,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The board describes a server that can hold accounts",
+      "detail": "This board no longer says there is only one user: it describes the server as a front door with one process per account behind it, and the rules that keep accounts apart. It names no person. The server's public health answer now says only that it is alive and which edition and release it is; the rest moved to the owner's admin list."
+    },
     {
       "item": "The server keeps no copy of what is said to the AI",
       "detail": "The always-on server used to keep a diagnostic file with the last five hundred AI calls in full, including the words sent and the answers. It no longer writes it, and deletes the old file when it starts. What it still keeps, in memory only and for the last fifty calls, is the shape of each call: the steps, how long each took, which model and how much text went in and out, so the desktop app can still show how a reply from the phone was produced. The spending record is unchanged."
@@ -395,7 +420,7 @@
     },
     {
       "item": "Commitments on the Crew board, each one shared or private",
-      "detail": "The owner's pick, 2026-11-23. The Crew board has a third button next to Board and Skill tree: Commitments. It shows the same timeline page as Gangsta, for the man whose tab is open. Y has commitments, rules, fines and templates of his own there, kept apart from the owner's like his skill tree. The owner's own are read-only on the board, even for him: he changes them in Gangsta or on his phone. Every commitment and rule now has a 'Shared with Y' switch (PC window and phone sheet), and Y has the same 'Shared with GBN' switch. The other man sees only what is shared, and all of it (note, answer, reason, fine, paid), plus the breaks of a shared rule. He never sees private ones, or that they exist, and never the templates; the satellite filters this, not the page. Every commitment and rule made before today is private; a new one starts shared and can be made private with one tap. A small 'Shared' mark shows which ones the partner sees."
+      "detail": "The owner's pick, 2026-11-23. The Crew board has a third button next to Board and Skill tree: Commitments. It shows the same timeline page as Gangsta, for the man whose tab is open. The other member has commitments, rules, fines and templates of his own there, kept apart from the owner's like his skill tree. The owner's own are read-only on the board, even for him: he changes them in Gangsta or on his phone. Every commitment and rule now has a 'Shared' switch (PC window and phone sheet), and the other member has the same 'Shared' switch. The other man sees only what is shared, and all of it (note, answer, reason, fine, paid), plus the breaks of a shared rule. He never sees private ones, or that they exist, and never the templates; the satellite filters this, not the page. Every commitment and rule made before today is private; a new one starts shared and can be made private with one tap. A small 'Shared' mark shows which ones the partner sees."
     },
     {
       "item": "Learn tab: a gallery, with Gangsta's suggestions at the bottom",
@@ -667,7 +692,7 @@
     },
     {
       "item": "Quests are tasks",
-      "detail": "A quest is now a task note that carries the quest's own fields (skill, type, difficulty, target, progress, reward, status), instead of a separate record in the skill tree held to a task by a link that kept drifting. The skill tree, the phone and the Crew board read the same quest list as before: it is filled from the task store on every read and never written to the tree file. The tree keeps the money - WP, badges, the ledger, and a list of quests already paid - so a claim pays once even when its second write, closing the task, is lost. On its first start the PC moves its quests onto their tasks; a satellite shows quests it has not seen moved as read-only until the PC pushes both files. Y's tree on the Crew board has its own task store for its quests. A quest made on the phone gets its ids at the satellite, derived from the tap's own id, so both machines make the same quest and a resent tap makes no second one; the route also stops dropping the phone form's type, tracking and unit. Quest taps on the satellite wait in the notes overlay, which the PC releases by recording the tap's id in its notes file. End Week is gone, so a one-time quest no longer goes back to zero at the end of a week. Failing a quest closes its task. A progress log is a task born done and is not listed on the Tasks page. New tasks keep their title as typed, where they used to read it back off a cleaned-up, numbered file name. Before the move, 74 leftover copies of five quests' tasks - made by an old bug that minted a new task on every page load - were deleted at the owner's request."
+      "detail": "A quest is now a task note that carries the quest's own fields (skill, type, difficulty, target, progress, reward, status), instead of a separate record in the skill tree held to a task by a link that kept drifting. The skill tree, the phone and the Crew board read the same quest list as before: it is filled from the task store on every read and never written to the tree file. The tree keeps the money - WP, badges, the ledger, and a list of quests already paid - so a claim pays once even when its second write, closing the task, is lost. On its first start the PC moves its quests onto their tasks; a satellite shows quests it has not seen moved as read-only until the PC pushes both files. The other member's tree on the Crew board has its own task store for its quests. A quest made on the phone gets its ids at the satellite, derived from the tap's own id, so both machines make the same quest and a resent tap makes no second one; the route also stops dropping the phone form's type, tracking and unit. Quest taps on the satellite wait in the notes overlay, which the PC releases by recording the tap's id in its notes file. End Week is gone, so a one-time quest no longer goes back to zero at the end of a week. Failing a quest closes its task. A progress log is a task born done and is not listed on the Tasks page. New tasks keep their title as typed, where they used to read it back off a cleaned-up, numbered file name. Before the move, 74 leftover copies of five quests' tasks - made by an old bug that minted a new task on every page load - were deleted at the owner's request."
     },
     {
       "item": "Tasks page: a quest's task shows its quest controls",
@@ -675,7 +700,7 @@
     },
     {
       "item": "Crew board on a phone: one row on top, and pinch to zoom",
-      "detail": "In skill tree mode the board's top is one row again on a phone: the two names, then small icons for Board, Skill tree, Settings and Log out (the words come back on a wide screen). The 'read only' line under it is gone; Y's AI money for the month stays on the Settings page. The phone version of the tree now zooms with two fingers, around the point between them, as the phone app does."
+      "detail": "In skill tree mode the board's top is one row again on a phone: the two names, then small icons for Board, Skill tree, Settings and Log out (the words come back on a wide screen). The 'read only' line under it is gone; the other member's AI money for the month stays on the Settings page. The phone version of the tree now zooms with two fingers, around the point between them, as the phone app does."
     },
     {
       "item": "Crew board: the phone's skill tree on a phone",
@@ -695,7 +720,7 @@
     },
     {
       "item": "New: each man's skill tree on the accountability board, one tab per man",
-      "detail": "The board now shows one man per tab, on the computer as on the phone, with a Board / Skill tree switch. The skill tree is Gangsta's own skill tree page in a board mode. GBN's tree comes from Gangsta and is read only there. The other man gets the full skill tree on the board itself, kept apart on the satellite and copied to the PC as a backup, with the AI buttons inside a monthly limit that only GBN can change, and no coach chat. A new Settings page lets each man choose what the other sees: single skills, whole areas, and tabs of the skill window (notes, resources and the Manage tab start hidden). Hidden parts are removed on the satellite before anything is sent. The other man's tree starts empty: no starter areas or skills, only the generic shop rewards."
+      "detail": "The board now shows one man per tab, on the computer as on the phone, with a Board / Skill tree switch. The skill tree is Gangsta's own skill tree page in a board mode. The owner's tree comes from Gangsta and is read only there. The other man gets the full skill tree on the board itself, kept apart on the satellite and copied to the PC as a backup, with the AI buttons inside a monthly limit that only the owner can change, and no coach chat. A new Settings page lets each man choose what the other sees: single skills, whole areas, and tabs of the skill window (notes, resources and the Manage tab start hidden). Hidden parts are removed on the satellite before anything is sent. The other man's tree starts empty: no starter areas or skills, only the generic shop rewards."
     },
     {
       "item": "Fixed: the climb looks right with only one step",
@@ -891,7 +916,7 @@
     },
     {
       "item": "This board has a second public copy, on GitHub",
-      "detail": "The satellite still serves it at /gangsta/status and /gangsta/status.json, and that is the live one. There is now also a copy in a public repository, GBN18/gangsta-status, for when a stable link is wanted rather than a running server: raw.githubusercontent.com/GBN18/gangsta-status/main/status.json. GitHub visibility is per repository, so one file of a private repo cannot be public on its own - hence a second repo that holds this file and nothing else. scripts/publish_status.py copies it there and refuses rather than publishes if the board stops declaring that it carries no personal data, if it has no docVersion, if it does not parse, or if anything but that one file would be committed. It pushes from the owner's PC with the credential already stored there, so nothing new had to be created or stored for it. Run it whenever this file changes; a copy that is only committed locally is not published, and the script now checks the remote rather than the file on disk to decide."
+      "detail": "The satellite still serves it at /gangsta/status and /gangsta/status.json, and that is the live one. There is now also a copy in a public repository of its own, for when a stable link is wanted rather than a running server. GitHub visibility is per repository, so one file of a private repo cannot be public on its own - hence a second repo that holds this file and nothing else. scripts/publish_status.py copies it there and refuses rather than publishes if the board stops declaring that it carries no personal data, if it has no docVersion, if it does not parse, or if anything but that one file would be committed. It pushes from the owner's PC with the credential already stored there, so nothing new had to be created or stored for it. Run it whenever this file changes; a copy that is only committed locally is not published, and the script now checks the remote rather than the file on disk to decide."
     },
     {
       "item": "Presses that did nothing, swept across the whole phone app",
