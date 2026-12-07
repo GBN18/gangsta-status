@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.38"
+    "docVersion": "2026-12-03.39"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Safer sync for the owner's own data",
+      "detail": "Until the owner moves to the new design, his desktop is the master of his data and keeps the server's copy level with it. Two new guards stop a fault from wiping that copy. The server now keeps a delete that would remove more than half of a big folder, and refuses an empty file sent over a full one. The desktop sends and takes nothing while its own folder looks far emptier than the server's, removes nothing the first time a folder syncs with a server, and never sends an empty file over a full one. Anything held shows in Settings with a Send anyway button that asks twice. Normal deletes still go through."
+    },
     {
       "item": "Groundwork: where each part runs",
       "detail": "The code now names four ways Gangsta can run: the desktop that owns its data, today's server copy, and two new ones for the coming step where the server owns a friend's data and every device works offline. The test server can now make an account whose data the server owns; the real server refuses to. A check in the tests makes sure every converted rule keeps its old answer, so the owner's apps behave exactly as before."
