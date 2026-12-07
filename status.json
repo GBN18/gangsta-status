@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.44"
+    "docVersion": "2026-12-03.45"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone chat on the new server",
+      "detail": "On the new kind of account, where the server keeps the data, a message from the phone is now answered by the server itself. Nothing waits for the PC. The message keeps the id the phone was given, so sending it again never makes a second answer."
+    },
     {
       "item": "Phone changes carry their own ids and time",
       "detail": "Every change the phone sends now carries an id that stays the same on every retry, the time it was made, and the ids of the new things it creates. A retried change is made once, and a change sent hours later keeps its real time. Also fixed: a calendar edit made while the phone was sending could be lost, and a half-sent alarm report counted mornings twice."
