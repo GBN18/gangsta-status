@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.36"
+    "docVersion": "2026-12-03.37"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -212,7 +212,7 @@
   "inDevelopment": [
     {
       "item": "Accounts for a few friends",
-      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. Next: the server owning the data."
+      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. Next: the server owning the data, with every device working offline."
     },
     {
       "item": "This status board",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Planned: every device works offline",
+      "detail": "The owner chose full offline for the step where the server starts to own each friend's data. The plan was rewritten after reading how other apps do it: every change is saved on the device first and shown at once, then sent; the server applies each change once, in its order; for the same field the newer change wins; a delete goes to a 30-day trash; text edited on two devices merges by itself; and a change the server refuses goes to a list where nothing is lost. Only AI and other internet things wait for a connection. Reading the code for the plan also found a small bug: a time block changed on the phone could, in rare cases, be added twice. Its fix is part of the plan."
+    },
     {
       "item": "Joining tried end to end on the test copy",
       "detail": "The test copy of the desktop app walked a friend's whole path against the test server, starting from an empty folder: the join screen with nothing running, joining with a code typed in lower case with spaces, the link to the server signed with the computer's own key, adding a phone with the ten-minute code, the device list, a second computer turned away, a removed phone told so, signing out and starting again with the old folder moved aside and nothing deleted, a new empty computer turned away from an account whose data came from another one, and every key ended when the account was closed. Twenty-two checks, all passed. The phone's side waits for the phone."
