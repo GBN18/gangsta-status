@@ -212,7 +212,7 @@
   "inDevelopment": [
     {
       "item": "Accounts for a few friends",
-      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. The server owning the data, with every device working offline, passed a full test run on one machine; next, the server runs the background jobs itself."
+      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. The server owning the data, with every device working offline, passed a full test run on one machine. The server now runs the background jobs itself, and the phone talks only to it. Next: several devices on one account (block lists are done, alarms come next), long times offline, and closing the test."
     },
     {
       "item": "This status board",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "One block list, many devices",
+      "detail": "A block list can now leave out some of an account's devices. The list editor has a Devices row with a switch for each device, shown only when the account has two or more devices, and a list's row says which devices it leaves out. Each PC's browser extension and each phone get only the lists that block them. Gangsta's own blocks and the standing rules still reach every device. Lists made before have no such choice and block every device, as before. A save from an older copy of the app never wipes the choice: the devices are set by a call of their own."
+    },
     {
       "item": "The phone talks only to your Gangsta server",
       "detail": "The phone's last two links to the old relay are gone. Its old chat thread went: a phone that used it opens its newest chat on the server, and a first line typed with no chat open starts one there. When the wake-up alarm hears a failed attempt, it now tells Gangsta through the server's chat, in a chat of its own named Alarm, and reads out only the reply to that line. Settings lost the relay's address and key fields and the phone chat switch, and the app removes the old values from the phone when it starts. A server that keeps an account's data never starts the old relay links. The owner's PC and server keep theirs for one more week, while the owner's phone runs without them."
