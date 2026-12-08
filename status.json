@@ -255,6 +255,10 @@
   },
   "latestUpdates": [
     {
+      "item": "The server judges new videos for the accounts it keeps",
+      "detail": "For an account the server keeps, no PC judges its videos, so the server does: for the phone's video wall and for every PC that works on a copy. It uses a key of its own, with a spending limit, and a paid model the service names. Never a free one: free calls are shared and run out, and then new videos would play unjudged. Each call is booked at its real price in that account's own spending record. On a copy, Settings no longer shows a key field, and the classifier status says the server judges. The owner's own PC and server keep exactly today's model."
+    },
+    {
       "item": "Gangsta keeps thinking with every PC off",
       "detail": "For an account the server keeps, the server now runs the jobs that use AI too: the warden and the night curfew (both off until you turn them on), the wake-up alarm's lines and voice, the Brain's own thoughts on the clock you chose, ideas for what to do instead of scrolling, the feed, and Learn suggestions from Watch. An idea now lands in the bell, and the PC's companion says it when it arrives. A PC that works on a copy stopped running the jobs that need the AI key, which only the server has. The Brain thinks by itself only while you use Gangsta: after three days with no device, it waits. The owner's own PC and server run exactly what they ran before."
     },
