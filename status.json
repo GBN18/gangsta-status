@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.66"
+    "docVersion": "2026-12-03.71"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -212,7 +212,7 @@
   "inDevelopment": [
     {
       "item": "Accounts for a few friends",
-      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. The server owning the data, with every device working offline, passed a full test run on one machine. The server now runs the background jobs itself, and the phone talks only to it. Several devices on one account work for block lists and alarms, long times offline and server outages are handled, and the test can be closed. A proof run of these steps on a scratch test server passed. Next: a 7-day trial with test accounts on real devices, then the owner's own account moves to the server."
+      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. The server owning the data, with every device working offline, passed a full test run on one machine, and a proof run on a scratch test server. Now being built, and tried on test servers first: the owner's own account moves to the server in place, so the server becomes the master of his data and his PC works on a copy. Done so far: a freeze that first stops phone writes for a few minutes, and then seals the account once nothing waits."
     },
     {
       "item": "This status board",
@@ -254,6 +254,26 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The real app can now hold accounts",
+      "detail": "The real desktop app is now in accounts mode, and the live server may own an account's data. Nothing changes for a desktop that is still linked the old way: it shows no sign-in screen, no Account card, and keeps its old link fields in Settings. A desktop that holds its own data but lost its link also keeps working on its own, because it could never join an account. Signing out never moves the real app's folder; only the test app does that."
+    },
+    {
+      "item": "The desktop's side of moving the data to the server",
+      "detail": "The desktop app has new one-time commands for the move, run while the app is closed. The first one makes a full backup zip, waits until the phone has nothing waiting, then sends every file to the server in pieces and checks each one by its fingerprint. The second pairs the desktop with a code, and refuses unless the server lists every file the desktop holds; if not, it undoes the pairing on its own. A third command goes back to the old way, but only when nothing is waiting on either side. Nothing is deleted: old files go to a backup folder."
+    },
+    {
+      "item": "Who owns an account's data, switched in place",
+      "detail": "An admin command can now give one account's data to the server, or back to its desktop. It is refused unless the account is sealed with nothing waiting, and the account's id must be typed again. The account's own process stops first, its folder stays where it is, and the files only the old role used are set aside in a trash folder, never deleted. Then the process starts again in its new role, and the command checks that it did."
+    },
+    {
+      "item": "A freeze for the owner's move",
+      "detail": "The server can now freeze one account in two stages. First the phone, the board and the tools stop writing: they are told 'moving' and try again later, and the phone keeps each change until then. The desktop still empties the queue. Then the account is sealed, which is refused while anything still waits. One guard covers every route at once, and a test reads every route from the code, so a new route is covered too. One call undoes it. While sealed, the desktop can list every file the server should hold, with its hash, send a file up in pieces that are checked as a whole before the file is put in place, and set a file aside. Nothing is ever deleted: a file set aside goes to a trash folder on the server."
+    },
+    {
+      "item": "The phone's activity list is not a log",
+      "detail": "The desktop stopped marking activities as done some time ago. The phone now matches it: a tap on an activity opens its editor, and the 'done' tap, which the server no longer accepted, is gone."
+    },
     {
       "item": "A proof run of the server's own work",
       "detail": "A new test run on one machine plays a small server with two test PCs and a test phone. The account's server starts all of its own background jobs, and each PC starts only the ones a copy should run. With every device off, a timed block still ends on the server by itself, and each device gets that when it is back. Then the run closes the test: reads still work, each device keeps its change, and each PC downloads every file, big ones included. 'Ended' is believed only a day later; then that PC keeps the data itself and calls the server no more. Opened again, the other devices send what waited. Ten mistakes planted on purpose each made the run fail."
