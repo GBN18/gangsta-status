@@ -255,6 +255,10 @@
   },
   "latestUpdates": [
     {
+      "item": "Gangsta keeps thinking with every PC off",
+      "detail": "For an account the server keeps, the server now runs the jobs that use AI too: the warden and the night curfew (both off until you turn them on), the wake-up alarm's lines and voice, the Brain's own thoughts on the clock you chose, ideas for what to do instead of scrolling, the feed, and Learn suggestions from Watch. An idea now lands in the bell, and the PC's companion says it when it arrives. A PC that works on a copy stopped running the jobs that need the AI key, which only the server has. The Brain thinks by itself only while you use Gangsta: after three days with no device, it waits. The owner's own PC and server run exactly what they ran before."
+    },
+    {
       "item": "The server keeps an account moving with every PC off",
       "detail": "For an account the server owns, the server now runs the background jobs that need no AI: the bell, calibration, rule blocks for the phone, blocks that come back after a timed opening, the task janitor, habit WP, time-limit warnings, and the small clean-ups some pages made when they were opened (a quest whose time ran out, a timed block that ended, a week that passed, a waiting memory). A PC that works on a copy of such an account stopped running the jobs whose work its next update wiped, so nothing blinks off and on. The owner's own PC and server run exactly what they ran before."
     },
