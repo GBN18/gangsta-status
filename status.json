@@ -212,7 +212,7 @@
   "inDevelopment": [
     {
       "item": "Accounts for a few friends",
-      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. The server owning the data, with every device working offline, passed a full test run on one machine. The server now runs the background jobs itself, and the phone talks only to it. Several devices on one account work for block lists and alarms, and long times offline and server outages are handled. Next: closing the test."
+      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. The server owning the data, with every device working offline, passed a full test run on one machine. The server now runs the background jobs itself, and the phone talks only to it. Several devices on one account work for block lists and alarms, long times offline and server outages are handled, and the test can be closed. Next: a proof run of these steps on the test server, then a 7-day trial with test accounts."
     },
     {
       "item": "This status board",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Closing the test",
+      "detail": "The owner can now close the friends' test with one command: first 'closing', then 'ended'. While it closes, the server still answers reads but refuses changes, and says so on every answer. Each test PC and phone keeps its changes, and each test PC pulls a whole copy of the account's files, big ones included. 'Ended' is believed only when two answers at least a day apart say it, and only the exact word counts. Then a test PC keeps the account's data itself and starts again on it, with the old server address kept so it can pair again. A test phone stops calling the server, keeps its alarms, lists and walls, and drops its photo missions, because nothing can judge a photo any more. The owner's own server, PC and phone never hear the word."
+    },
     {
       "item": "Long times offline, and server outages",
       "detail": "A device that was offline for weeks can still send its changes. A record deleted on another device is remembered for 90 days, past the 30-day trash, so an older edit to it is still refused with the words 'It was deleted on another device.' A change made more than about 3 months ago is refused whole and waits in 'Couldn't sync', where Try again sends it as a new change. A test PC away for more than 30 days pulls the whole list of files again. While the server does not answer, the test PC's title bar shows 'offline' with words about the server, and its button checks again at once. The test phone shows one small line under the menu while the server does not answer. The owner's own PC and phone look as before."
