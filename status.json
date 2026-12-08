@@ -255,6 +255,10 @@
   },
   "latestUpdates": [
     {
+      "item": "The phone talks only to your Gangsta server",
+      "detail": "The phone's last two links to the old relay are gone. Its old chat thread went: a phone that used it opens its newest chat on the server, and a first line typed with no chat open starts one there. When the wake-up alarm hears a failed attempt, it now tells Gangsta through the server's chat, in a chat of its own named Alarm, and reads out only the reply to that line. Settings lost the relay's address and key fields and the phone chat switch, and the app removes the old values from the phone when it starts. A server that keeps an account's data never starts the old relay links. The owner's PC and server keep theirs for one more week, while the owner's phone runs without them."
+    },
+    {
       "item": "The server judges new videos for the accounts it keeps",
       "detail": "For an account the server keeps, no PC judges its videos, so the server does: for the phone's video wall and for every PC that works on a copy. It uses a key of its own, with a spending limit, and a paid model the service names. Never a free one: free calls are shared and run out, and then new videos would play unjudged. Each call is booked at its real price in that account's own spending record. On a copy, Settings no longer shows a key field, and the classifier status says the server judges. The owner's own PC and server keep exactly today's model."
     },
