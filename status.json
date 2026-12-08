@@ -212,7 +212,7 @@
   "inDevelopment": [
     {
       "item": "Accounts for a few friends",
-      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. The server owning the data, with every device working offline, passed a full test run on one machine. The server now runs the background jobs itself, and the phone talks only to it. Several devices on one account work for block lists and alarms. Next: long times offline and server outages, then closing the test."
+      "detail": "The live server runs as the router since 2026-12-03, with the owner's account as its first and only account so far. Joining with a code works on the server and in the test copies of the desktop and phone apps; the desktop's three local locks wait for the owner's check in his browsers, and the phone's side waits for an end-to-end try. The server owning the data, with every device working offline, passed a full test run on one machine. The server now runs the background jobs itself, and the phone talks only to it. Several devices on one account work for block lists and alarms, and long times offline and server outages are handled. Next: closing the test."
     },
     {
       "item": "This status board",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Long times offline, and server outages",
+      "detail": "A device that was offline for weeks can still send its changes. A record deleted on another device is remembered for 90 days, past the 30-day trash, so an older edit to it is still refused with the words 'It was deleted on another device.' A change made more than about 3 months ago is refused whole and waits in 'Couldn't sync', where Try again sends it as a new change. A test PC away for more than 30 days pulls the whole list of files again. While the server does not answer, the test PC's title bar shows 'offline' with words about the server, and its button checks again at once. The test phone shows one small line under the menu while the server does not answer. The owner's own PC and phone look as before."
+    },
     {
       "item": "A chat alarm rings on the phone used last",
       "detail": "An alarm set on a phone already rang only on that phone. An alarm asked for in chat now names one phone when an account has used two or more phones in the last 30 days: the phone used last, meaning the one where the app was open or a chat line was typed most recently. Work a phone does in the background does not count. Only that phone collects the alarm. With one phone nothing changes, so a phone that pairs again still gets its alarms. Switching an alarm off in chat still reaches every phone, because the alarm may be on any of them."
