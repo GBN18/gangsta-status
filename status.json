@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.64"
+    "docVersion": "2026-12-03.65"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Changes that couldn't sync are kept, and copies check themselves",
+      "detail": "On the new kind of account, a change the server refuses is no longer only a short message. Settings lists it with the reason, on the PC and on the phone, and you can try it again, keep its words in today's journal, or throw it away. Every hour the PC and the phone also check that their copy is the same as the server's, and fetch again anything that is not. On the owner's own PC and phone nothing changes."
+    },
     {
       "item": "The phone's words fit the new kind of account",
       "detail": "On the new kind of account, the server keeps your data, not a PC. The phone's texts now say so: an empty day waits for your day to arrive, a change says 'Sent', and nothing says it waits for the PC or must be started on the PC. On the owner's own phone the words stay as they were."
