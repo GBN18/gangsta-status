@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.62"
+    "docVersion": "2026-12-03.63"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Notes written on the phone merge with edits made on the PC",
+      "detail": "On the new kind of account, the phone now sends what changed in a skill's note, Gangsta's note, a journal entry or a task's details, not only the whole text. So when the same note was also changed on the PC in the meantime, both changes stay. If the phone's change cannot be added (for example, the phone was away for a long time), its whole text goes in, so nothing typed is lost. On the owner's own phone nothing changes."
+    },
     {
       "item": "The cart, the shop and recipes work with no signal on the phone",
       "detail": "On the new kind of account, every change to the shopping cart works with no signal: lists, columns, sums and types too. A recipe's ingredients go onto the cart at once and are sent later. In the shop, a reward can be bought, taken back or removed with no signal, and the points change at once. Buying time and adding a new reward still need the server, and the phone now says so in plain words. Fixed on the way, on the PC too: a new type with nothing in it yet can now go on a shopping list. On the owner's own phone nothing changes."
