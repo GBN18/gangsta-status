@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.54"
+    "docVersion": "2026-12-03.55"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Each setting lives in one place",
+      "detail": "On the new kind of account, every setting now has one home. The warden, the alarm, the reply style, memory, web search, the AI models, the video judge and the tasks folder belong to the account: the server keeps them, and each PC reads them from its copy, even offline. A change sends only the values that changed, so two devices can change different settings and both are kept, and a late change never overwrites a newer one. The warden's off switch still lifts every block at once. Choices about one PC (activity tracking, the browser, the companion) stay on that PC. On the owner's own setup nothing changes."
+    },
     {
       "item": "Pictures and files picked on a PC go with the change",
       "detail": "On the new kind of account, a picture, a resource file, a course folder or a folder of exported notes picked on a PC now works even offline: Gangsta keeps a copy of what it read with the change and sends it to the server first, in small pieces that go on where they stopped. The server stores the same picture under the same name. Big files the server keeps (saved resources, video thumbnails, painted pictures) are fetched the first time a page opens them. A file over 256 MB can't be added this way yet."
