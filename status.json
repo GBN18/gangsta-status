@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.71"
+    "docVersion": "2026-12-03.75"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,22 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The move to the server has a full test run",
+      "detail": "A test run moves a practice PC to a practice server, goes back, and moves again; a second run moves a copy of the real file set. Every file arrives the same. The run found three problems in the move steps (a refused switch, and settings lost twice), and all three are fixed. A step-by-step move-day tool is ready."
+    },
+    {
+      "item": "The owner's phone can pair with a code",
+      "detail": "The real phone app now has accounts. Until the phone pairs, it works exactly as before on its old link, and Settings shows Pair with a code. Pairing first sends every change the phone still holds, then gives the phone its own key. Alarms, rules and switches stay as they are. Leaving the account on this phone keeps everything on it."
+    },
+    {
+      "item": "Crew board sign-in with a one-time code",
+      "detail": "The crew board now opens with a code box. The board's owner makes a code for a member; it works once and lasts 7 days. After a member's first code, his old way in stops working, so only codes let him in. The old way stays as a small link for members who have no code yet."
+    },
+    {
+      "item": "The crew board and the deals tool keep working after the move",
+      "detail": "A server that owns an account's data now also runs the crew board's daily reminder, as the old copy server did. The crew board is in the account's daily backup, which every desktop pulls. The deals tool now answers right on such a server: what it has seen, a look on request, and its settings."
+    },
     {
       "item": "The real app can now hold accounts",
       "detail": "The real desktop app is now in accounts mode, and the live server may own an account's data. Nothing changes for a desktop that is still linked the old way: it shows no sign-in screen, no Account card, and keeps its old link fields in Settings. A desktop that holds its own data but lost its link also keeps working on its own, because it could never join an account. Signing out never moves the real app's folder; only the test app does that."
