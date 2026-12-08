@@ -255,6 +255,10 @@
   },
   "latestUpdates": [
     {
+      "item": "Background jobs have one table",
+      "detail": "Where each background job runs (the warden, the alarm keeper, the bell, the feed, the task janitor and the rest) is now written in one table, for each kind of device and server. Nothing moved yet: every device and server starts exactly what it started before. The next steps use the table to run an account's jobs on the server while its PCs are off."
+    },
+    {
       "item": "A full test of the new kind of account",
       "detail": "A test run now proves the new kind of account. It starts a server, two PCs and a phone on one machine, makes 500 changes with each device offline for a while, and plays the hard cases: the same thing edited on two devices, an edit to something another device deleted, and a reward claimed on both. Then every copy must be the same, byte for byte, and each change must have happened once. It found six problems, all fixed now: a device's own quick second edit was refused, only one PC could join such an account, an edit to a deleted task was lost without a word, a deleted cart item gave the wrong reason, a PC back online waited up to a minute to send, and a pull could mix two versions of a text. On the owner's own PC and phone nothing changes."
     },
