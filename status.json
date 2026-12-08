@@ -255,6 +255,10 @@
   },
   "latestUpdates": [
     {
+      "item": "The server keeps an account moving with every PC off",
+      "detail": "For an account the server owns, the server now runs the background jobs that need no AI: the bell, calibration, rule blocks for the phone, blocks that come back after a timed opening, the task janitor, habit WP, time-limit warnings, and the small clean-ups some pages made when they were opened (a quest whose time ran out, a timed block that ended, a week that passed, a waiting memory). A PC that works on a copy of such an account stopped running the jobs whose work its next update wiped, so nothing blinks off and on. The owner's own PC and server run exactly what they ran before."
+    },
+    {
       "item": "Background jobs have one table",
       "detail": "Where each background job runs (the warden, the alarm keeper, the bell, the feed, the task janitor and the rest) is now written in one table, for each kind of device and server. Nothing moved yet: every device and server starts exactly what it started before. The next steps use the table to run an account's jobs on the server while its PCs are off."
     },
