@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.98"
+    "docVersion": "2026-12-03.99"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone Deals can check a listing for free",
+      "detail": "Phone Deals can now open a listing's own Marketplace page, the way a browser does, and read if it is sold or pending, its price, when it was posted and all its photos. It costs no credits. First step: a test of whether the server is allowed to read the page."
+    },
     {
       "item": "New friends' accounts can chat from the start",
       "detail": "A new account made by the admin waited for its PC to send Gangsta's personality, so a friend who started on the phone got an error in chat. Now every new account is kept on the server from the start, as decided for phase 6, and uses the built-in personality until the friend writes their own."
