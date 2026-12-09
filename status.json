@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.75"
+    "docVersion": "2026-12-03.76"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The owner's data now lives on the server",
+      "detail": "The move is done. Every file arrived the same, nothing was removed from the PC, and all settings stayed the same. The PC now works on a copy of the server's data, the phone keeps working as before until it pairs, and the Crew board works as before."
+    },
     {
       "item": "The move to the server has a full test run",
       "detail": "A test run moves a practice PC to a practice server, goes back, and moves again; a second run moves a copy of the real file set. Every file arrives the same. The run found three problems in the move steps (a refused switch, and settings lost twice), and all three are fixed. A step-by-step move-day tool is ready."
