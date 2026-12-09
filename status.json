@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.94"
+    "docVersion": "2026-12-03.97"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The admin's control room",
+      "detail": "The admin now has a Control room tab on the Back-End page. It shows each account's AI money this month: spent, cap, how much is used, and whether background jobs or chat are paused. It also shows the friends' caps added up, and the limit to set on the friends' AI project. The admin can change each account's cap, the 80% stop, the warden and Brain speeds, the defaults for everyone, and the starter pack. Only the admin's account sees the tab; the server refuses everyone else."
+    },
+    {
+      "item": "New friends start with a starter pack",
+      "detail": "A new friend's account starts with the admin's starter pack: a list of distracting sites and phone apps, three habits (Workout, Read, Meditate) and five empty skill areas (Health, Learning, Work, People, Discipline). It is written once, on the account's first start, and never over anything already there. The warden still starts off. The admin can change the pack; a change reaches only accounts made after it."
+    },
+    {
+      "item": "The admin can turn a friend's warden off",
+      "detail": "When the admin turns the warden off for a friend, that friend's Gangsta turns it off within 15 seconds and lifts every block it set, on PC and phone. It cannot be turned back on until the admin allows it; Settings shows 'Turned off by the admin.' The nudge that says 'do this instead' now runs for a friend only while their warden is on, and it counts as background AI, so it stops at 80% of the month."
+    },
     {
       "item": "A friend can use their own OpenAI key",
       "detail": "In Settings, under the AI meter, a friend can paste their own OpenAI key. The server checks it once with a free call, then keeps it locked: each friend's lock is different, and the key is never shown, logged or synced again. The friend picks when it pays: every time the shared AI stops (the default), or only for chat after 100%. The video judge never uses it. Until the owner turns this on for the server, the card says a key cannot be kept yet."
