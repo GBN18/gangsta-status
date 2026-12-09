@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.85"
+    "docVersion": "2026-12-03.90"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,26 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "More checks on the AI meter and the admin's switches",
+      "detail": "New tests make sure the bar uses the admin's own background stop, says 'paused' when the month cannot be counted, and that a friend's PC pages never show dollars. The warden's new interval now moves its clock in a way a test can see. 25 planted mistakes each fail a test."
+    },
+    {
+      "item": "Friends see their monthly AI on the phone too",
+      "detail": "On a friend's phone, the SET tab shows 'AI this month': a bar and one sentence with the share used, what is paused, and the day it comes back. It is never in dollars. The owner's phone shows nothing new, and an older server simply has no card."
+    },
+    {
+      "item": "Friends see their monthly AI on the PC, never in dollars",
+      "detail": "In a friend's Gangsta, Settings shows a bar of this month's AI with a plain sentence: how much is used, what is paused, and the day it comes back. From the background stop on, a short line sits above the chat box too. The model fields are hidden, because the admin picks the models. A friend sees no dollar amounts anywhere: the AI call list, the reply details and the recipe painter show none. The owner's Gangsta looks the same as before, with today's model names in the hints."
+    },
+    {
+      "item": "An AI meter for friends' accounts (server side)",
+      "detail": "A friend's account can now tell its PC and phone how much of the month's AI is used, as a percent, never in dollars, and when it comes back. It also says which features the admin turned off. The numbers are the same ones the limit uses, so background jobs stop exactly where the bar says. The PC and phone screens that show it come next."
+    },
+    {
+      "item": "The admin's limits for friends' background AI",
+      "detail": "In a friend's account the warden never looks more often than the admin allows, and a new interval holds at the next look, with no restart. The admin can stop a friend's new feed cards and the Brain's automatic thoughts, or make them less often. A friend may still choose slower, never faster. Feed quests still close on time when new cards are off. The owner's own account is not touched."
+    },
     {
       "item": "One AI policy for all friends, set by the admin",
       "detail": "The admin now keeps one list of AI rules for friends: a monthly share, which models they use, and whether web search, pictures and voice are on. There are defaults, and each friend can have their own changes. A change holds on the friend's next request, with no restart. Limits already set by hand were carried over, so nothing changed for anyone. A friend whose feature is off sees a plain 'turned off by the admin' message, and nothing is sent. The owner's own account has no policy. The rules stay switched off on the live server for now."
