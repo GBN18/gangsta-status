@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.90"
+    "docVersion": "2026-12-03.91"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -212,7 +212,7 @@
   "inDevelopment": [
     {
       "item": "Accounts for a few friends",
-      "detail": "The live server runs as the router since 2026-12-03. The owner's account moved onto it on 2026-12-09: the server is now the master of his data, his PC works on a copy, and his phone is paired. Joining with a code works on the server and in the test copies of the desktop and phone apps. Now being built: the money side for friends (one gate in front of every paid AI call, a monthly share per friend, and an admin page), tried on the test server first. Done so far: the cost book prices every paid call honestly and names who paid; every paid AI call goes through one gate."
+      "detail": "The live server runs as the router since 2026-12-03. The owner's account moved onto it on 2026-12-09: the server is now the master of his data, his PC works on a copy, and his phone is paired. Joining with a code works on the server and in the test copies of the desktop and phone apps. Now being built: the money side for friends, tried on the test server first. Done so far: the cost book prices every paid call honestly and names who paid; every paid AI call goes through one gate; the admin sets AI rules for all friends or for one; friends see their monthly share on PC and phone, never in dollars; the admin's floors for the warden, the Brain and new feed cards. Waiting for the owner's answers: the admin page, chat limits, a friend's own key and starter packs."
     },
     {
       "item": "This status board",
