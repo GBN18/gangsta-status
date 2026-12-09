@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.84"
+    "docVersion": "2026-12-03.85"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "One AI policy for all friends, set by the admin",
+      "detail": "The admin now keeps one list of AI rules for friends: a monthly share, which models they use, and whether web search, pictures and voice are on. There are defaults, and each friend can have their own changes. A change holds on the friend's next request, with no restart. Limits already set by hand were carried over, so nothing changed for anyone. A friend whose feature is off sees a plain 'turned off by the admin' message, and nothing is sent. The owner's own account has no policy. The rules stay switched off on the live server for now."
+    },
     {
       "item": "Owner alerts about friends' AI: once a month, and only known kinds",
       "detail": "When a friend's background AI stops at 80% of the month, or the month is used up, the owner hears it once that month, not every hour, and a server restart does not tell it again (the marks are kept in a file). When the friends' shared credit runs out, the owner gets one alert for all friends, not one per friend. An account's process can only send the alert kinds the server knows, each one line long, so it cannot fill the owner's chat."
