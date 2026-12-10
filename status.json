@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.142"
+    "docVersion": "2026-12-03.146"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,22 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Uninstalling asks about your data",
+      "detail": "Uninstalling the PC app now removes its start-with-Windows entry and asks 'Also delete my Gangsta data on this PC?', with No as the default. Yes deletes the app's data folder on this PC; No keeps it for a later install. An update and a silent uninstall never ask and keep everything. Uninstalling never deletes the account on the server."
+    },
+    {
+      "item": "Delete my account on the phone",
+      "detail": "The phone's Settings now has a 'Delete my account' card on an account. It says what happens, offers to export the data first, and asks for the word DELETE in a box before Delete works. Only the server's yes changes the phone: then it is cleared, its blocks lift and its alarm stops, and the join screen says the account was closed and the day its data goes. No network or a refusal changes nothing, and the request is never kept for later. The owner's account shows that it cannot be deleted here."
+    },
+    {
+      "item": "Delete my account on the PC",
+      "detail": "Settings > Privacy now has a 'Delete my account' card on a PC that is signed in to an account. It says what happens (every device signed out at once, the server's data deleted for good 7 days later, and the person who runs the server can undo it until then), offers to export the data first, and has 'Also delete Gangsta's data on this PC', off by default. The button works only after typing DELETE. Then the PC signs out and starts again; with the box ticked, its Gangsta folder is deleted at that start. The owner's account shows that it cannot be deleted here."
+    },
+    {
+      "item": "Delete my account: the server side",
+      "detail": "A friend can now close their account from a signed-in device by typing DELETE. At once every device of the account is signed out, its pairing codes stop working and its server process stops. The data is deleted for good 7 days later; inside those 7 days the person who runs the server can undo it, and the friend pairs their devices again with a new invite. What stays after that is only the account's id and two dates, plus its AI spend added to an unnamed monthly total. The owner's account can never be deleted this way."
+    },
     {
       "item": "Recently deleted on the phone",
       "detail": "On an account, the phone's Settings has a 'Recently deleted' card under the privacy switches. It shows the same list as the PC, read only when it is opened: what was deleted on any device in the last 30 days, with the day each one goes. Restore is sent like every other phone change: the row says 'Restoring…' at once, waits for the network if there is none, and is done only once. If its 30 days are over, the phone shows the server's own words."
