@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.146"
+    "docVersion": "2026-12-03.147"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The privacy page",
+      "detail": "A plain page says what Gangsta keeps, where it goes and who can see it. It is public at /privacy. The apps will ask a friend to read it once before anything is recorded, and each device can say if it is the person's own, a work PC or a shared family PC."
+    },
     {
       "item": "Uninstalling asks about your data",
       "detail": "Uninstalling the PC app now removes its start-with-Windows entry and asks 'Also delete my Gangsta data on this PC?', with No as the default. Yes deletes the app's data folder on this PC; No keeps it for a later install. An update and a silent uninstall never ask and keep everything. Uninstalling never deletes the account on the server."
