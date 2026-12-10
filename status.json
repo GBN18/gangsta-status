@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.137"
+    "docVersion": "2026-12-03.140"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Export my data on the phone",
+      "detail": "On an account, the phone's Settings has an 'Export my data' button under the privacy switches. It gets the same zip from the server as the PC, keeps only the newest one inside the app, and opens Android's share sheet, so the person chooses where the file goes (Files, a drive, an email). If the server says no (for example, one export an hour), the phone shows the server's own words."
+    },
+    {
+      "item": "Export my data",
+      "detail": "Settings > Privacy has an 'Export my data' button. It saves a new folder in Downloads with two zip files: the account's data as the server keeps it, and what only this PC has (old activity days, practice boards and their media). A PC that keeps its data itself saves one zip of its whole data folder. Keys, logs, temporary files and other people's data (the Crew board) are left out, and a note in the zip says so. The server gives each account one export an hour, and it answers only for the caller's own account. If the server's part is missing, the page says why, and this PC's part is still saved."
+    },
+    {
+      "item": "Devices say which account they send to",
+      "detail": "While a phone sends its use, blocks apps or sites, or counts a time limit, its notification shade says whose Gangsta it sends to. If the blocking guard is running, its notification carries the line; otherwise a quiet notice does, and it lists what is on. The notice goes away when all of these are off, and comes back if it is swiped away while something is still on. With notification previews off, the lock screen shows only 'Gangsta is running'. On the PC, the tray icon's tooltip names the account too."
+    },
     {
       "item": "Generic alarm lines and hidden screen pictures",
       "detail": "With 'Personal alarm lines' off (the default for friends), the alarm's lines are written from the day and the wake phrase only: no tasks, no wake-up block and nothing Gangsta knows about the person. If the morning's lines were already written as personal ones, they are written again, generic. The phone does not speak personal lines while the switch is off (a built-in line rings instead), and a wrong phrase gets no live reply from the chat. With 'Hide the companion from screenshots and screen shares' on (the default for friends), the companion window is left out of screenshots and screen shares, and on the phone the recent-apps screen shows no picture of the app (Android 13 and later). A change works at once, with no restart. The owner's account keeps its own alarm lines and its screenshots, as before."
