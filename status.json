@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.134"
+    "docVersion": "2026-12-03.137"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Generic alarm lines and hidden screen pictures",
+      "detail": "With 'Personal alarm lines' off (the default for friends), the alarm's lines are written from the day and the wake phrase only: no tasks, no wake-up block and nothing Gangsta knows about the person. If the morning's lines were already written as personal ones, they are written again, generic. The phone does not speak personal lines while the switch is off (a built-in line rings instead), and a wrong phrase gets no live reply from the chat. With 'Hide the companion from screenshots and screen shares' on (the default for friends), the companion window is left out of screenshots and screen shares, and on the phone the recent-apps screen shows no picture of the app (Android 13 and later). A change works at once, with no restart. The owner's account keeps its own alarm lines and its screenshots, as before."
+    },
+    {
+      "item": "Privacy switches in Settings",
+      "detail": "Settings on the PC has a new Privacy tab. It shows each privacy switch of the account with its default: discreet block screens, notification previews, personal alarm lines, hiding the companion from screenshots and screen shares, and how long activity detail is kept (for good, or 30, 90 or 365 days). 'Use the defaults' moves every switch to the defaults, after a question that lists each change. Keeping detail for fewer days asks first, because the older days then keep only their totals, and that cannot be undone. The phone's Settings has the first three switches. A change names only the switch that was turned, so a change made on another device in the meantime is never put back. The phone uses its change at once, even before it is sent, and a refused change goes back. The switches belong to the account: a PC that works on a copy sends the change to the server like every account setting, and a server that owns the data makes a phone's change exactly once. The old mirror keeps no account settings, so it answers 'Change this on your PC'. The owner's account keeps today's behaviour until he changes a switch himself."
+    },
+    {
+      "item": "Discreet block screens",
+      "detail": "When an account has discreet words on (the default for friends), a block screen on the phone tells people nearby nothing. It says only 'This app is paused' (or this site, or this video), and when the block ends. A small 'Why?' shows the app's name and Gangsta's own line. The app-hopping screen says 'One app for 40 minutes' or 'Time to switch to your list'; the trail of apps and the 'never count it' button wait behind 'Why?' too. A time limit's name is behind 'Why?' as well. Gangsta's nudge on the PC says only 'Time to switch to your list.' Gangsta knows his block line shows after 'Why?', and the warden and the chat say so. With discreet words off, as on the owner's account, every screen and every word stays as it was."
+    },
     {
       "item": "Private notifications",
       "detail": "When an account has notification previews off (the default for friends), notifications name nothing that people nearby could read. On the phone, the title and text say only things like 'Gangsta: a time limit is close' or 'Gangsta: 2 tasks today', also on a pop-up at the top of the screen; the task or rule is in the expanded view only, and the lock screen shows a short neutral version. On the PC, a chat reply pop-up says 'Gangsta replied', a time-limit pop-up has a fixed title and no text, and a pomodoro pop-up has no text. The bell and the app still show everything. With previews on, as on the owner's account, every notification stays as it was."
