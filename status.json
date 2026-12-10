@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.112"
+    "docVersion": "2026-12-03.113"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Downloaded addons on the PC",
+      "detail": "The PC now asks for its account's addons with its own build key and installs the signed packs it is given. Every byte is checked against the signed list of files before anything is installed. Each version gets its own folder, the version before stays for a rollback, and a pack is removed only after two good answers in a row leave it out; its saved data always stays. A downloaded addon's own calls run on the server. Tried on the test server with a test-only addon."
+    },
     {
       "item": "Signed addon packs",
       "detail": "Addons can now come as signed downloads. The owner's PC builds each one and signs it with its own key. The server checks the signature and every file before it keeps one, keeps the last three versions, and hands the files only to accounts that have the addon. Nothing downloads them yet."
