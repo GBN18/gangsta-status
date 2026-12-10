@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.106"
+    "docVersion": "2026-12-03.110"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,22 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Watch for every account",
+      "detail": "Watch stays in the app for everyone, and each account keeps its own lists: channels, saved collections, how far a video got, what was seen and what the judge said. A test now checks that two accounts never see each other's lists and that a new account opens with empty lists and no error. Nothing in Watch is anyone else's: no channel is added for you, and nothing needs a login or a key. The judge that sorts the list counts under each person's own monthly AI share. A new account's empty Watch page shows one short card with the three ways to fill it: add a channel you learn from, or open your Watch Later or a saved collection once with the browser extension on."
+    },
+    {
+      "item": "Developer mode: the machine room only for the admin",
+      "detail": "The desktop app has a developer mode now. Only the admin's account has its switch, and it is on there by default. It shows the Back-End page (the prompt feed, the pipeline, the companion's sliders) and the technical settings: the models, the keys, the server link, the old phone relay, the work clock and the AI trace log. Every other account gets a short Settings page with what a person uses: notifications, the companion's look, habits, the parts of the day, the warden's kill switch and their own key. Block lists moved into Activity as a third tab, and Memory is its own page, 'What Gangsta knows about you'. The server also refuses a model change from any account that is not the admin's, so no device can go around the limits. The PC remembers the last answer about who the admin is, so a failed call never hides anything from the admin; an older server is asked through the control room's own check. Two dead items left Settings for everyone: the chat search history and an old note about where memories are kept."
+    },
+    {
+      "item": "The Crew switch: Crew words only where the account has the Crew",
+      "detail": "Each account now has a catalog that the server's door answers itself: whether the account has the Crew board, whether it is the admin's, and (later in this phase) which downloaded addons it gets. The PC and the phone ask for it every ten minutes and keep the last good answer, so a server that is away or refuses never takes anything away; a device that never had an answer shows no Crew words. Only an account with the Crew sees the share switches, the Shared marks and the partner's name on the Commitments pages, and only there does a new commitment or rule start shared; for every other account everything is private. The Crew habit warning and the PC's hourly Crew backup also run only for that account."
+    },
+    {
+      "item": "The VS Code approval alert is removed",
+      "detail": "The owner no longer needs the addon that sounded an alert when VS Code waited for an approval, so it is deleted for everyone: its page, its card and its desktop part are gone. Its small settings file on the PC is left alone and nothing reads it. This is the first step of the friends build's addons phase, which makes the owner's personal parts downloads that only his account gets."
+    },
     {
       "item": "Phone Deals: no check limit, Check old, photos sent from home",
       "detail": "The daily limit of 20 Apify checks is gone: the page now just shows how many checks ran today and how many wait. Checks wait in one line, two at a time; Check now jumps to the front of the line. A new Check old button, on the PC and the phone, checks every listing the list shows that was not checked for a day; it asks first and says what it will cost. The server could not download most Marketplace photos (old photo links expire, and the server's network often cannot reach the photo servers), so the PC and the phone now download the missing photos of deals and flips from home and send the copies to the server. A refused check now says what the server said, not that the server did not answer, and every check writes one line to the server log."
