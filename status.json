@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.131"
+    "docVersion": "2026-12-03.134"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Private notifications",
+      "detail": "When an account has notification previews off (the default for friends), notifications name nothing that people nearby could read. On the phone, the title and text say only things like 'Gangsta: a time limit is close' or 'Gangsta: 2 tasks today', also on a pop-up at the top of the screen; the task or rule is in the expanded view only, and the lock screen shows a short neutral version. On the PC, a chat reply pop-up says 'Gangsta replied', a time-limit pop-up has a fixed title and no text, and a pomodoro pop-up has no text. The bell and the app still show everything. With previews on, as on the owner's account, every notification stays as it was."
+    },
+    {
+      "item": "Server logs keep no one's words",
+      "detail": "A new check reads every log line in the code, the addons' code too, and fails when one would print a message, a title, a note or a prompt. On the server each line names its account by id only. The AI trace stays off on the server for every account, as it has been since December 3, so no copy of anyone's prompts is kept there."
+    },
+    {
+      "item": "Ask about my screen keeps no picture",
+      "detail": "The picture from 'Ask about my screen' now goes to the AI with that one question and is not saved anywhere. Chat keeps the question, the answer and a short note that a screenshot went with it. A later message in that chat is told the screenshot was not kept, and the AI cannot ask to see it again. A click on the small picture shows all of it before you send. Screen questions asked before this change are left as they were."
+    },
     {
       "item": "Old activity becomes daily totals",
       "detail": "An account that keeps activity detail for a limited time (a friend's default is 30 days) has its older days folded into daily totals: the time per app, site, category and device. Window titles, page titles and addresses are dropped. The totals stay exactly the same, and the category rules still re-sort old days; a video keeps its own verdict. The Activity page says when a day keeps only its totals. Rows that arrive late for such a day, from a phone that was away, go into its totals once. Old video verdicts keep only their category, so the video check still knows them. The fold checks every total before it removes a day, and refuses a day that does not read back the same. The owner's account keeps everything, so nothing changes there."
