@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.118"
+    "docVersion": "2026-12-03.120"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,14 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Privacy switches for each account",
+      "detail": "Each account now has a set of privacy switches, kept on the server and known to the phone. The admin's own account keeps today's behaviour; every other account starts with the more private defaults. Nothing uses the switches yet; the next steps do, one by one."
+    },
+    {
+      "item": "Addons can add their own lines to Gangsta's instructions",
+      "detail": "An addon that is switched on can now add a short section to the main chat's instructions (on the PC and for the phone) and to the Brain's context. Nothing uses it yet. A recorded test also pins today's answers of one more built-in integration, so its later move into an addon can be checked word for word."
+    },
     {
       "item": "Addons can add chat tools and small cards",
       "detail": "Groundwork for moving the work clock into an addon. An addon can now give Gangsta's chats a tool of its own (offered only while the addon is on, and never under the name of a built-in tool) and draw a small card on the Activity page. A recorded test pins what the work clock answers today, so the coming move can be checked against it. Nothing changes for you yet."
