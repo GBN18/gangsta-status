@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.105"
+    "docVersion": "2026-12-03.106"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone Deals: no check limit, Check old, photos sent from home",
+      "detail": "The daily limit of 20 Apify checks is gone: the page now just shows how many checks ran today and how many wait. Checks wait in one line, two at a time; Check now jumps to the front of the line. A new Check old button, on the PC and the phone, checks every listing the list shows that was not checked for a day; it asks first and says what it will cost. The server could not download most Marketplace photos (old photo links expire, and the server's network often cannot reach the photo servers), so the PC and the phone now download the missing photos of deals and flips from home and send the copies to the server. A refused check now says what the server said, not that the server did not answer, and every check writes one line to the server log."
+    },
     {
       "item": "Phone Deals checks read Apify correctly",
       "detail": "The first real checks marked every listing \"not on Marketplace any more\". Apify did find them; Gangsta read field names from the scraper's documentation that its real answer does not have. It now reads the real answer, calls a listing gone only when the page clearly says so, and treats an empty answer as a failed check (three in a row, a day apart, count as gone). The wrong marks are cleared once. A check costs about one cent, so there is now a limit of 20 checks a day and 2 at the same time. Sold and pending now come from the listing page itself: the scraper's own sold field was wrong for a listing you checked by hand."
