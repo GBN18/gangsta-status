@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.123"
+    "docVersion": "2026-12-03.130"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Delete one day of activity",
+      "detail": "The Activity page has a \"Delete this day\" button for the day on screen, any day, not only today. It first asks, naming the day in full. Then it deletes that day's computer apps, websites and phone activity, including the phone's own raw record of the day, so a later rebuild cannot bring it back. Other days, rules and categories stay. It is off when a range of days is on screen."
+    },
+    {
+      "item": "Shorter web addresses in activity",
+      "detail": "Activity now keeps a web page's address without the part after \"?\" or \"#\", where search words and account ids live. A video page keeps its video id, so videos are still told apart and classified. A name or a sign-in in an address is dropped too. Video verdicts saved from now on keep the shorter address as well. Days saved before keep what they have."
+    },
+    {
+      "item": "A private list of apps and sites",
+      "detail": "Apps and sites on a new private list are saved only as \"Private\", with their time: no name, window title or address. It works for PC programs, for sites in the browser, and for phone apps and sites. The phone now cleans its own events before it sends them, and the server cleans them again for an older phone. A new account starts with common banking and payment apps on the list; an existing account starts with an empty one. The list is on the Activity page's rules tab and in the phone's Settings, where an app is picked from the phone's apps and a site is typed. A change made on the phone waits for the network and applies once, also on the old mirror server, which keeps the change beside the synced list until the computer has it and never writes the computer's file. The computer's open list shows a change from the phone as soon as it arrives."
+    },
     {
       "item": "Privacy Mode remembers and ends by itself",
       "detail": "Privacy Mode now runs for an hour, until 07:00 tomorrow, or until it is turned off, and a restart keeps it. While it is on nothing is recorded, but blocks keep working: it no longer switches off the part of the app that serves them. The tray and the companion menu have the same three choices."
