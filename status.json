@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.114"
+    "docVersion": "2026-12-03.115"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Addon phone parts built as signed downloads",
+      "detail": "An addon's phone part can now be built on its own and signed into its download, with the class the phone starts and a key for the phone build it fits. Addon code names colours by name, never the app's resource numbers, and a test checks it uses only the addon API. Nothing loads on the phone yet: that is the next step."
+    },
     {
       "item": "Downloaded addons in the app",
       "detail": "The PC app checks every downloaded addon again before it runs any of it (the signature, its build key and every file), then loads its page and its desktop part. The addon list shows only the addons the account has, and an addon that does not load says so on its card. Tried on the test app with the test addon."
