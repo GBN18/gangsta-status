@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.190"
+    "docVersion": "2026-12-03.193"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,14 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The phone's setup after a pairing",
+      "detail": "A phone that has just joined an account now runs a short setup after the privacy page, once. A new friend picks what they will use (app blocking, website blocking, the alarm, and the optional pages). Then the phone asks only for the permissions those features need, one screen each, with a short reason, and every one can wait for later. Then come the account's own questions (name, pronouns, wake and sleep), if no device answered them yet. Wake and sleep set the phone's quiet hours, and the first alarm is added at the wake time, switched off. The settings checklist shows only the rows the chosen features need. A phone that was set up before never sees this; after a new pairing, an account from before sees only the permission screens."
+    },
+    {
+      "item": "The phone's first questions (server part)",
+      "detail": "The server now answers the phone's setup. The phone can ask what is still open for the account: its own questions (name, pronouns, wake and sleep) and which features the account's phones use (app blocking, website blocking, the alarm). The phone can answer the account's questions with the same rules as the PC's first page: once per account, on whichever device is first; a later answer is refused and changes nothing. The feature pick is kept with the account, once, so the next phone, or the same phone after a reinstall, gets the same pick without asking again. The phone can also skip the first talk, as the PC can. Accounts from before are never asked and never changed. The phone screens come next."
+    },
     {
       "item": "A new account's first chat opens by itself, with a Skip button (PC)",
       "detail": "On the PC, the chat page now opens a new account's first chat, Getting to know you, by itself, once on each PC. It does this only from a new, empty chat: never over a chat the person opened, and never over text they typed. While the talk is open, a bar above the chat box says what it is and has a Skip questions button; after Skip, it is a normal chat. If the chat comes from the server a moment later, it opens when it arrives. On the phone the talk works the same way, and Gangsta ends it when asked; the phone's own Skip button comes later."
