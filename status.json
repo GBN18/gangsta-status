@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.155"
+    "docVersion": "2026-12-03.158"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Pause all blocking on the PC",
+      "detail": "Right-click Gangsta's icon in the tray and choose 'Pause all blocking': 15 minutes, 1 hour, 3 hours, or until 07:00. Every website wall on the PC drops at once, even offline, and comes back by itself. Nothing is deleted. The Blocking page says so while it holds and has a 'Resume now' button. The phone gets the same switch in a later step."
+    },
+    {
+      "item": "Pause all blocking on the server",
+      "detail": "The server now keeps one 'Pause all blocking' switch per account: for 15 minutes, an hour, three hours, or until 07:00 tomorrow. While it holds, Gangsta makes no new blocks, says no time-limit warnings and does not argue in chat. Nothing is deleted, and every wall is back when it ends. The newest press wins, so an old pause from a phone that was offline cannot undo a newer resume. The buttons on the PC and the phone come next."
+    },
+    {
+      "item": "Pausing the browser keeps the walls",
+      "detail": "Pausing the browser's recording (in the tray, in Settings or on the Activity page) used to stop the whole browser link, and every website wall on the PC fell with it. Now the link always runs on the PC: a pause only stops it from keeping tabs, and the walls and the video check stay up. The Activity page shows a 'not recording' badge while it is paused."
+    },
     {
       "item": "The end of the test on the phone",
       "detail": "The phone now hears the day a friend's test ends and says it in the line under the menu, while that day is ahead. Your alarms and lists stay on the phone. The line goes if the admin takes the account off the list, and a new pairing forgets the day. An answer to a pairing no longer counts for the test's end."
