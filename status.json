@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.185"
+    "docVersion": "2026-12-03.187"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,14 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "A new account's first page asks about you (PC)",
+      "detail": "On a new account, the first page now also asks about you: your name (filled in from sign-up), your pronouns, and when you wake and go to sleep. A line under the times shows what Gangsta will keep, for example: plan your day between 07:00 and 22:00, tell you what is due today at 07:00, and your night from 22:00 to 06:00. A new PC of a new account shows two parts, About you and This PC; once the account has answered, another PC asks only This PC. Start Gangsta keeps this PC's answers first, then the account's. If another device answered first, the app simply starts."
+    },
+    {
+      "item": "A new account keeps its name, pronouns, wake and sleep once (back-end part)",
+      "detail": "The back-end can now keep the first answers of a new account: the name and the pronouns Gangsta uses, and the wake and sleep times. Wake and sleep set the day's times once: the calendar plans from the first whole hour awake to the last whole hour before sleep, the night curfew's hours are stored from sleep to wake (the warden itself stays off), and the morning list of things due today comes at the first whole hour awake instead of 8:00. Wake and sleep in the same hour are refused. The date still changes at midnight for everyone. An account from before, and an account that answered already, is never asked and never changed. The PC page that asks comes next."
+    },
     {
       "item": "A new PC asks three questions before Gangsta starts",
       "detail": "After sign-in and the privacy page, a new PC now shows one more page: Start with Windows, Gangsta on your screen, and Record app and site time, each with one line on why. On your own PC all three start on. On a work PC or a shared family PC, start with Windows starts off, and recording is off and cannot be turned on. Start Gangsta keeps the answers and opens the app. Each answer can be changed later: Settings > General, the tray icon, and Settings > Tracking. A PC that was used before never sees this page."
