@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.207"
+    "docVersion": "2026-12-03.211"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,22 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Fixed a crash when focus blocking restarts",
+      "detail": "When the focus settings were saved, the time-block watcher or the night curfew could restart while its first check was still running. Then the whole engine stopped. Each watcher now keeps its own timer, and two restarts at the same moment wait for each other."
+    },
+    {
+      "item": "Clear words when a network blocks Gangsta (phone)",
+      "detail": "A phone call that gets no answer now says plain words instead of a raw error. When Android says the network has internet but Gangsta's server does not answer, the phone says the network blocks it and suggests mobile data or Wi-Fi. The line under the menu says the same, and the waiting changes still go out later."
+    },
+    {
+      "item": "Clear words when a network blocks Gangsta (PC screens)",
+      "detail": "On a network that blocks Gangsta's server, the title-bar chip says 'network blocks Gangsta' and, on hover, what to do. A check that finds it still blocked says 'still blocked'. The 'Getting your data' screen of a new PC says the plain words instead of a raw error, and the 'Your data' card in Settings shows a Network row."
+    },
+    {
+      "item": "Clear words when a network blocks Gangsta (server and PC engine)",
+      "detail": "When the internet works but the network stops Gangsta's server (a school or office filter, a proxy, a Wi-Fi before its sign-in page), the PC now says so: 'This network blocks Gangsta's server. Try another network, for example a phone hotspot.' It never marks the app offline, so the app does not flap between online and offline. The server never says 'No internet' any more: its own AI call that fails says 'Gangsta's AI can't be reached right now.' The pairing call, the account card, AI calls and the data pull all know the block."
+    },
     {
       "item": "The first-week list on the phone's HOME",
       "detail": "The phone shows the same first-week list on HOME, above the day. 'Show me' opens the chat, the calendar, the task sheet or the Skill Tree. 'Hide this list' hides it at once and waits for a signal if there is none. The last list shows with no signal too. An account with no list asks the server only once a day."
