@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.178"
+    "docVersion": "2026-12-03.182"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,22 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The map names the tabs inside Brain > Watch again",
+      "detail": "The earlier update left them out of the map and the guide. The plan has the guide name the app's real tabs, so they are back, and the PC test checks them against the menu like every other place. The guide keeps its own list of words it must never say."
+    },
+    {
+      "item": "The phone links to the guide, and its words name the right places",
+      "detail": "SET on the phone has a 'What is where' card with 'Open the guide', which opens the server's guide page in the browser. It shows only when the server says it has the guide, so a new app on an older server shows nothing new. A test checks the phone's menu against the same list of tiles the map is checked against. Hints that named old places now name the real ones: the code for a new device is under Settings > AI & Focus > Account > Add a device on the PC (SET > Account on the phone), time-limit rules are made in Activity > Block lists > Rules, and break time is counted by the categories in Activity > Categories."
+    },
+    {
+      "item": "Settings links to the guide; the menu lists Profile and Privacy",
+      "detail": "Settings > General has a line 'What is where' with 'Open the guide', which opens the server's guide page in the browser. It shows only when the PC has a server. The All pages menu now lists the Profile and Privacy tabs of Settings, as the page has them. A test reads the app map on every build: every place it names on the PC must be in the menu, and every page a friend sees must have its own section."
+    },
+    {
+      "item": "Gangsta knows where things are in the app, and a public guide shows the same map",
+      "detail": "One map lists every page on the PC and the phone, the menu path to each place, what the chat can do there and what only the app can do, and a short list of the app's own words (WP, Pocket, MIT, the warden). The chat gets the map cut to what the account has: a page that is off, an addon that is off, the warden while it is off and the MIT before it is used are left out. The same map, without the chat's own lines and without the admin's tools, is a public page on the server: /gangsta/guide. Three of Gangsta's own lines now name places the way the map does: Activity > Categories, Activity > Block lists, and Commitments on the PC or COMMIT on the phone."
+    },
     {
       "item": "The phone menu follows the page switches too",
       "detail": "SET on the phone has a Pages card with the same four switches as the PC: LIFT (Practice), FOOD (Recipes), ROUTINE (Library) and CART (Shopping Cart). An off page has no tile in the menu. Any other way into it, such as an old saved tab or a routine from the break wall, shows 'This page is off. Turn it on in SET, under Pages.' and the page shown stays. A page switched off while it is open closes to HOME. A switch turned with no network waits and is sent later; the card shows it at once. The card shows only when the server keeps the switches, so a new app on an older server changes nothing."
