@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.201"
+    "docVersion": "2026-12-03.204"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The companion saves power on battery, and the strong graphics card is a setting",
+      "detail": "On battery, or when Windows asks for fewer animations, the companion draws at 15 fps at most, without the hum and glitches, with still eyes and still scanlines, and without the flash when the face changes. Your own settings come back when that ends, and the companion's settings card says why it is calmer. The flash on a face change now also follows the 'Screen hum & glitches' switch. Settings › General has a new switch, 'Use the strong graphics card (restart)': a new install starts with it off, an older install keeps it on, and a change works from the next start."
+    },
+    {
+      "item": "Willpower (WP) in full, and ⋯ buttons",
+      "detail": "Each page now spells out 'Willpower (WP)' once, at a fixed label: the Skill Tree's top bar, the Shop's credits line, the Quest column on the Tasks page, the Pomodoro counter, the habit settings and a game's settings. 'Most important task (MIT)' is spelled out once too: in the count at the top of the Tasks page, on the Command Post's MIT panel and in Settings. The pocket now says what it is: part of the next WP. Task rows, calendar blocks, skill nodes and cart items have a ⋯ button that opens the same menu as a right-click. On the phone, task rows and habit chips have one that opens what a long press opens. Right-click and long press still work. On the phone, the Skill Tree header, the Shop and the MIT group on Home use the long words too."
+    },
+    {
+      "item": "Example questions on an empty chat",
+      "detail": "An empty chat now shows four example questions, on the PC and on the phone: 'What can you do?', 'Where do I set a block rule?', 'Plan my day' and 'Add milk to the cart'. While the Shopping Cart page is off, the last one is 'Remind me what I'm working on' instead. A tap sends the question as if you typed it, and the questions go away with the first message. A second tap while the first one is still on its way does nothing. A skill's coach chat does not show them. The PC and the phone read one shared list of cases, so both always show the same four. Also on the phone: the Preview button under Report a problem now looks like a button, not plain text."
+    },
     {
       "item": "Report a problem on the phone (phone part)",
       "detail": "The phone has a 'Report a problem' card in its settings, just above 'Delete my account'. It shows only when the server can take reports. You write one line, press 'Preview the report' and read the whole text before you send it: the app's version, Android and the phone's model, which permissions are given, the features picked, any crash notes and the last 300 lines of the phone's own small log. Keys and e-mail addresses are taken out first, with the same rules as on the PC. When the app crashes, the phone now keeps a short note. A note goes only inside a report you send, and it is deleted once the server took it. The notes and the log are kept out of Android's backup."
