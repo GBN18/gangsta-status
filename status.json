@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.193"
+    "docVersion": "2026-12-03.195"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,14 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The companion: hide, rest and its own words (PC part)",
+      "detail": "On the PC, Hide is now a small menu: for 1 hour, until 07:00, or until you call the companion back from the tray. The choice holds after a restart, and only a timed hide brings the companion back by itself. Rest is a menu too: quiet for 30 minutes, 1 hour, 2 hours or until 07:00, with Wake up now. Settings › Companion now has the two switches that matter: the face, and ideas when you drift. The old switches that did nothing are gone, and so is the separate return timer. Warnings for desktop apps work now; before, only websites got them. Every line the companion says comes from the account's own lines, and the chat's map of the app says where Hide and Rest are."
+    },
+    {
+      "item": "The companion's lines and switches (server part)",
+      "detail": "Each account now has its own companion lines, kept in its data. A new account gets calm, neutral lines. The owner's account keeps the lines it has today: they are written once into its data, not kept in the code. Rest now means 'quiet until a time': until then the companion gives no warnings, no suggestions and no lines from the back-end. A line that waited more than 5 minutes for the companion is dropped. The face and the suggestion when you drift each get a switch; a switch never set counts as on, as before. A new PC on a new account starts gently: the warnings stay off until the warden is turned on for the first time, from the PC or the phone. The PC screens come next."
+    },
     {
       "item": "The phone's setup after a pairing",
       "detail": "A phone that has just joined an account now runs a short setup after the privacy page, once. A new friend picks what they will use (app blocking, website blocking, the alarm, and the optional pages). Then the phone asks only for the permissions those features need, one screen each, with a short reason, and every one can wait for later. Then come the account's own questions (name, pronouns, wake and sleep), if no device answered them yet. Wake and sleep set the phone's quiet hours, and the first alarm is added at the wake time, switched off. The settings checklist shows only the rows the chosen features need. A phone that was set up before never sees this; after a new pairing, an account from before sees only the permission screens."
