@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.213"
+    "docVersion": "2026-12-03.215"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,14 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Launch checklist: clearer words for a missing download page",
+      "detail": "When the page that friends download Gangsta from is missing or not public, the launch checklist now says exactly that, instead of only asking for a new version."
+    },
+    {
+      "item": "A launch checklist before friends are invited",
+      "detail": "A written checklist must be all green before the first friend is invited: the code checks, a published release, the server's settings, the public guide and privacy page, a restore drill, and a fresh account on a clean PC and phone. A small script checks the parts a computer can check; it only reads and never shows a key. Then one friend first, a week of reading their reports, and then the rest."
+    },
     {
       "item": "WP earned per day in the control room",
       "detail": "The control room has a new table: each account's WP on a normal day, how many days had any WP, and today so far. The admin can count over 7, 14, 21 or 28 days. An older server simply shows no table."
