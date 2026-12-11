@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.170"
+    "docVersion": "2026-12-03.173"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Settings on the PC has a Profile tab",
+      "detail": "Settings > Profile on the PC holds your name and pronouns, the same as the phone's box. Save is on only when something changed. When the server cleans what you typed, the line under the box says what was kept. A change made on the phone shows here, but never overwrites what you are typing."
+    },
+    {
+      "item": "Your name and pronouns can be set on the phone",
+      "detail": "The phone settings have a Profile box: your name and your pronouns (he/him, she/her, they/them, or your own). A save works with no signal too and is sent later. The server cleans what it gets, and the box then shows what was saved. With no pronouns chosen, Gangsta uses they/them. The box shows only on a server that keeps the profile."
+    },
+    {
+      "item": "Gangsta knows each account's name and pronouns",
+      "detail": "Each account now has a small profile with its name and pronouns. Gangsta calls you by your own name, and an account with no profile is spoken to neutrally. If your pronouns are not he/him, the instructions say so in one line. A new account that has not written a persona of its own reads a built-in one, so it can chat from the first minute. A test now freezes today's instructions, so they only change as planned."
+    },
     {
       "item": "Standing phone rules pause when the server is gone",
       "detail": "The phone keeps its walls when it is offline. But a rule with no end time, from a server that never answers again, would hold for ever. Now, after 7 days with no answer from the server, the phone pauses its standing rules: rule windows, time limits and blocks with no end. Timed blocks still run to their end. The phone says so once, in a notice and in the line under the menu. The first answer from the server brings every rule back."
