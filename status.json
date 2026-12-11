@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.195"
+    "docVersion": "2026-12-03.197"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,14 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Report a problem (PC part)",
+      "detail": "Settings › General has a new card: Report a problem. You write one line, press Preview, and read the whole report exactly as it will be sent: your line, the app's version, the Windows version, the state of the server link and of the browser extension, a short list of settings (switches and numbers only) and the last 200 lines of the engine's log. Keys, e-mail addresses and your Windows user name are taken out first, and the AI's own log is never read. Nothing is sent until you press Send. The Control Room has a new Problem reports list: open a report to read it, or delete it (the page asks once more)."
+    },
+    {
+      "item": "Report a problem (server part)",
+      "detail": "A friend's app can now send a problem report to the server. The server keeps it for the admin alone, outside the friend's own data, and takes keys, e-mail addresses and the Windows user's folder name out once more before it keeps it. A report is at most 256 KB, and an account can send 20 a day; after that it hears a clear 'too many reports today'. The admin is told when a report arrives, without the friend's words, and reads or deletes reports in the Control Room. Deleting an account deletes its reports too. The PC screens come next."
+    },
     {
       "item": "The companion: hide, rest and its own words (PC part)",
       "detail": "On the PC, Hide is now a small menu: for 1 hour, until 07:00, or until you call the companion back from the tray. The choice holds after a restart, and only a timed hide brings the companion back by itself. Rest is a menu too: quiet for 30 minutes, 1 hour, 2 hours or until 07:00, with Wake up now. Settings › Companion now has the two switches that matter: the face, and ideas when you drift. The old switches that did nothing are gone, and so is the separate return timer. Warnings for desktop apps work now; before, only websites got them. Every line the companion says comes from the account's own lines, and the chat's map of the app says where Hide and Rest are."
