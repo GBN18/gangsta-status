@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.160"
+    "docVersion": "2026-12-03.163"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Every wall says who holds the block",
+      "detail": "Each block screen now has one short line under its reason that says who holds the block: 'You asked for this', 'Gangsta's warden', 'Night curfew', 'Time block: <name>', 'Your rule: <name>' or 'Your list: <name>'. The server writes the line, so the browser's wall and the phone's say the same words. On a discreet wall the line waits behind Why?, like the reason. The browser extension is now version 0.9.1."
+    },
+    {
+      "item": "The phone says when an alarm from chat lands",
+      "detail": "When an alarm you asked for in chat is set or switched off on the phone, the phone now shows a short notice: 'Alarm 07:00 set from chat' or 'Alarm 07:00 switched off from chat'. Only for a request made under an hour ago, so a fresh install does not bring a burst of old notices. With notification previews off, the notice uses neutral words and the time waits in the expanded view."
+    },
+    {
+      "item": "Calls, the clock and emergency apps are never blocked",
+      "detail": "No wall on the phone covers calls, emergency apps, the safety hub, the clock or the default SMS app: the app wall, the hop wall and a break's wall all leave them open. The phone also finds its own default dialer, clock and SMS app, whatever they are called. The server refuses to make a block that would cover one (for example a block on 'phone' or 'clock'), so the chat never says it blocked something that will not be blocked. The list is shared by the server and the phone, and tests hold both to it."
+    },
     {
       "item": "Pause all blocking and the warden's switch on the phone",
       "detail": "The phone's Settings tab has a new Blocking card. It pauses every wall for 15 minutes, 1 hour, 3 hours or until 07:00, on every device, and deletes nothing. The walls on the phone drop at once, even with no network: the press waits and is sent later. The card also holds the warden's switch; turning it off asks first, lifts every block the warden set and keeps your own. Each half shows only when the server offers it. While blocking is paused, the phone's notification says until when, and the PC's texts now name the phone too."
