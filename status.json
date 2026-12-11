@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.167"
+    "docVersion": "2026-12-03.168"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The phone helps with battery savers",
+      "detail": "Some phones stop apps in the background to save battery, and then the blocker quietly does nothing. The phone now asks Android directly to let Gangsta run, and on Samsung, Xiaomi, OPPO, vivo and Huawei phones the setup list shows the few steps for that brand and opens its settings page. The phone also notices when its blocker was stopped while the screen was on for more than 20 minutes, so a night of sleep never counts. Then it says so once, with the steps, and the computer's bell gets one note about it too. Nothing else hears about it: Gangsta's chat does not."
+    },
     {
       "item": "Alarms can be strict or normal",
       "detail": "Each alarm is now strict or normal. A strict alarm works as before: it stops when you say the phrase or finish the mission. A normal alarm also has a Stop button on the ringing screen and on the notification, and snooze and talking still work. A mission only goes with a strict alarm, so picking a mission makes the alarm strict. A new alarm gets the account's default: strict for the owner's account, normal for a friend's. You can ask for either one in chat too, and the morning history says when the Stop button was used."
