@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.182"
+    "docVersion": "2026-12-03.185"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "A new PC asks three questions before Gangsta starts",
+      "detail": "After sign-in and the privacy page, a new PC now shows one more page: Start with Windows, Gangsta on your screen, and Record app and site time, each with one line on why. On your own PC all three start on. On a work PC or a shared family PC, start with Windows starts off, and recording is off and cannot be turned on. Start Gangsta keeps the answers and opens the app. Each answer can be changed later: Settings > General, the tray icon, and Settings > Tracking. A PC that was used before never sees this page."
+    },
+    {
+      "item": "A new PC opens its first questions before anything starts (start-up part)",
+      "detail": "On the very first start in a new folder, the app now marks the PC's first questions as open before anything else starts, and keeps the companion hidden until they are answered. A PC that was used before is never marked: its settings, its pairing, its log or its start-with-Windows mark show that. The answer sets start with Windows (on an installed build only) and the companion: on the screen, or hidden until you call it from the tray or with Summon Gangsta. While it is hidden that way, it does not come back by itself."
+    },
+    {
+      "item": "A new PC can hold its recording until its first questions are answered (back-end part)",
+      "detail": "A new PC gets a small file on its very first start (the next update writes it). While that file is there, nothing is recorded on that PC, for every account: the app and site recorder keeps nothing, and the browser extension's visits stop before any video lookup. The answer keeps whether the recorder starts by itself on that PC: a yes keeps it running, a no stops it at once and it stays off at the next start. A work PC or a shared family PC never records, whatever the answer says. A PC that was used before never gets the file."
+    },
     {
       "item": "The map names the tabs inside Brain > Watch again",
       "detail": "The earlier update left them out of the map and the guide. The plan has the guide name the app's real tabs, so they are back, and the PC test checks them against the menu like every other place. The guide keeps its own list of words it must never say."
