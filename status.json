@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.226"
+    "docVersion": "2026-12-03.227"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "A test installer for the uninstall check",
+      "detail": "One installer of the test app was built to check the uninstall steps on a spare machine. It has its own file name, so it is never taken for the real one, and it is not shared anywhere."
+    },
     {
       "item": "Alerts to your own chat",
       "detail": "Every account can now link its own chat for alerts, on the PC (Settings, Profile) and on the phone (SET). A short code links it, and Unlink stops every message at once. Each account's alerts go only to its own chat; with no link, nothing is sent. The chat number stays on the server and never reaches a device."
