@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.216"
+    "docVersion": "2026-12-03.222"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,30 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone app rules pick the same rule every time",
+      "detail": "When several of your phone app rules match one app, the rule that is the whole name wins, then the longest one. Before, the app could take a different rule each time the Activity page loaded. The PC and the phone use the same rule and the same test cases."
+    },
+    {
+      "item": "Search pages keep only the engine's name",
+      "detail": "A search results page is saved as 'Google Search', 'Bing Search' and so on, without the words that were searched. This holds for every account and for new rows; days already saved keep what they have."
+    },
+    {
+      "item": "A paused browser keeps only its name",
+      "detail": "While the browser's recording is paused, the PC keeps only the browser's name and its time, with no window title. Other programs are recorded as before."
+    },
+    {
+      "item": "Wake and sleep in the profile",
+      "detail": "Settings > Profile on the PC and the phone now show the wake and sleep times and can change them. A change moves only the hour of the 'due today' note; the planning hours stay in the Calendar and the night hours in Settings."
+    },
+    {
+      "item": "Memory is back in Back-End",
+      "detail": "The page 'What Gangsta knows about you' is called Memory again and is the first tab of Back-End. Back-End now shows for everyone, but without developer mode it has only the Memory tab. Old links and the menu's search open it there."
+    },
+    {
+      "item": "Three pronoun choices",
+      "detail": "The profile and the first questions now offer he/him, she/her or they/them, on the PC and the phone. The free-text choice is gone; anything else reads as they/them."
+    },
     {
       "item": "The server restarts after any stop",
       "detail": "If the server ever stops, even without an error, the hosting service now starts it again within seconds. Before, only a crash brought it back."
