@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.232"
+    "docVersion": "2026-12-03.233"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The outside-lists reader becomes the owner's own addon",
+      "detail": "The part that lets the chat read the owner's outside lists is now an addon of the owner's own. It runs on the owner's server, where the chat runs now, so the chat can read those lists again. The owner's PC sends its saved settings there once, by itself, and the server never replaces what it already has. Its page moved out of Settings and Back-End into the addon. What the chat is told did not change: a test compares it word for word."
+    },
     {
       "item": "Personal addons leave the installers",
       "detail": "The owner's two personal addons are no longer inside the desktop app or the phone app that friends will install. The owner's own devices download them as signed packs from the account's server, which lists them for the owner's account only, like a small addon store. The server is built with them and a desktop build without them; a check after every build looks inside the app, its pages, its back-end and the phone app for words only that personal code holds, and stops the ship if a personal part is still there. The server's public health answer now also gives one number, how many addon parts its build has, and names none."
