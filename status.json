@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.222"
+    "docVersion": "2026-12-03.225"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Safer pages on the PC",
+      "detail": "Replies, cards, journal entries and task notes are cleaned before they are shown, so nothing in them can run as code. Every PC page also has a content-security rule: only the app's own scripts and its checked addon packs run. Anything the rule blocks is noted in the window log, with each address cut down to its site."
+    },
+    {
+      "item": "Your own companion lines",
+      "detail": "Settings > Companion has a new 'Your lines' card. Each account can change what the desktop companion says, or press 'Default' to use the default words again. Only changed lines are kept, so better default lines still reach the rest."
+    },
+    {
+      "item": "Skip questions on the phone",
+      "detail": "During the first talk ('Getting to know you'), the phone now shows a bar above the chat box with a 'Skip questions' button, like the PC. A skip waits in the queue when there is no signal."
+    },
     {
       "item": "Phone app rules pick the same rule every time",
       "detail": "When several of your phone app rules match one app, the rule that is the whole name wins, then the longest one. Before, the app could take a different rule each time the Activity page loaded. The PC and the phone use the same rule and the same test cases."
