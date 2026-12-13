@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.239"
+    "docVersion": "2026-12-03.240"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone Deals shows the sum on skipped phones too",
+      "detail": "Skipped phones, and the ones listed before the watch began, now show their resale price, costs and net profit, worked out from the price list for free. It also makes the Profit sort useful for them."
+    },
     {
       "item": "Phone Deals keeps every phone, and ended ones go last",
       "detail": "The list stopped at 300 listings and old ones were deleted. Now every phone is kept for good, for statistics later, and All shows the real number, 100 rows at a time. Pending listings, then pages not found once, then twice, then sold or gone ones are always at the bottom, whatever the sort. The day a listing is first found sold or gone is saved too."
