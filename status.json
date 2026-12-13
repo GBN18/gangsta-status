@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.238"
+    "docVersion": "2026-12-03.239"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone Deals keeps every phone, and ended ones go last",
+      "detail": "The list stopped at 300 listings and old ones were deleted. Now every phone is kept for good, for statistics later, and All shows the real number, 100 rows at a time. Pending listings, then pages not found once, then twice, then sold or gone ones are always at the bottom, whatever the sort. The day a listing is first found sold or gone is saved too."
+    },
     {
       "item": "Downloads and updates come from the Gangsta site",
       "detail": "Gangsta now has its own download page on the server. A person types the code they were invited with, and the page shows the newest version for Windows, Android and the browser extension; the code still works for signing in afterwards. Only a version the admin published can be downloaded. The PC app made for friends now updates itself from the same server, and the phone shows a card that opens the page. There are now two servers: beta, which gets every change first, and stable, which gets only releases. A phone whose sign-in ended stops its update check like every other server call."
