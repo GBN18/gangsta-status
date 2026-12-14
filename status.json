@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.247"
+    "docVersion": "2026-12-03.248"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The desktop app no longer names the download addons the server keeps",
+      "detail": "What the core knew of each download addon by name (the classes of its calls, its data folder, its line in the help map) moved into the server's build, and so did this status document. The desktop app sends every call of a download addon to the server, as before, and learns the addon's folder from the account's catalog. The build scanner now refuses the name of the most personal one, not only its code. One help text about linked alerts no longer gives it as an example."
+    },
     {
       "item": "The control room can look at two servers, and a release carries only its own server",
       "detail": "The admin's control room page has a Beta / Main switch. Main is the friends' server: its AI money and rules, addons, starter pack and problem reports. The switch shows only on a PC that holds that server's admin key, which stays encrypted there; the server answers the same room paths behind that key. A packaged release now carries a server table with only the release server in it, in the backend and in the app; daily builds are unchanged. The release script has a trial mode that builds and scans the packages without a tag, a push or an upload. A new account's companion has a fuller default voice: more lively, more direct, and calmer on serious topics."
