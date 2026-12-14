@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.246"
+    "docVersion": "2026-12-03.247"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The control room can look at two servers, and a release carries only its own server",
+      "detail": "The admin's control room page has a Beta / Main switch. Main is the friends' server: its AI money and rules, addons, starter pack and problem reports. The switch shows only on a PC that holds that server's admin key, which stays encrypted there; the server answers the same room paths behind that key. A packaged release now carries a server table with only the release server in it, in the backend and in the app; daily builds are unchanged. The release script has a trial mode that builds and scans the packages without a tag, a push or an upload. A new account's companion has a fuller default voice: more lively, more direct, and calmer on serious topics."
+    },
     {
       "item": "The shared board leaves the PC app",
       "detail": "The two-person board runs only on the server now. A PC build carries none of its code, page or sign-in, and the check of every finished build looks for it. The launch check, the deploy approval and the release script know the new friends' server, which takes releases only."
