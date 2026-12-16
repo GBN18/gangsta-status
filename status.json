@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-16.1"
+    "docVersion": "2026-12-16.2"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Releases take less time",
+      "detail": "A release raises the version number in one small commit. When the commit before it already passed every check, only the tests that read the version number now run on it, instead of all of them. A version number in saved test results still means the full check. The Windows installer now builds while those checks run, and the phone app after them. The release upload sends big files in pieces. The phone tests can run in three processes when they run alone (413 s down to 254 s); inside the full check they stay in one, because there it made everything slower. The old test app's build steps are gone from the checks."
+    },
     {
       "item": "Release 1.0.1",
       "detail": "Release 1.0.1 of the desktop app, the always-on server and the phone app, cut from one commit that passed every check. The server keeps serving the release before it (1.0.0)."
