@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-03.260"
+    "docVersion": "2026-12-16.1"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Release 1.0.1",
+      "detail": "Release 1.0.1 of the desktop app, the always-on server and the phone app, cut from one commit that passed every check. The server keeps serving the release before it (1.0.0)."
+    },
     {
       "item": "A test no longer breaks at each release",
       "detail": "One saved test result held the app's version number, so the first version bump made it fail and stopped the release before anything was pushed. That test now hides the version, the same way it already hides dates and times."
