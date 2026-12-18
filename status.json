@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-16.8"
+    "docVersion": "2026-12-16.14"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,30 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Daily and journal without file names",
+      "detail": "Daily notes and journal entries are found by their date only. The Journal page no longer shows an old file name under each entry, and the two old \"where is today's file\" requests are gone."
+    },
+    {
+      "item": "Old task file names cleaned out",
+      "detail": "The design notes, maps and the task mock no longer mention the old task files. The note about the old folder relay, removed in October, is gone."
+    },
+    {
+      "item": "Tasks named by id (phone)",
+      "detail": "The phone finds every task by its id. Filed tasks are marked archived and stay out of Home, the calendar, the plan and reminders. Moving a block, accepting a plan and saying how long a task took all send the task id. Changes queued by an older phone build that still name a file are dropped instead of sent. New journal entries carry their date."
+    },
+    {
+      "item": "Tasks named by id (PC screens)",
+      "detail": "The Tasks page, the calendar, the day plan, the Command Post, the focus timer and chat now name each task by its id. Ticking a task off keeps the same id, so undo and the \"how long did it take?\" card always find it. The task window no longer shows a file name, and the old developer Tasks tab in Settings is gone."
+    },
+    {
+      "item": "Tasks named by id (server part)",
+      "detail": "Every task is now found by its own id, not by an old file name. A one-time change runs on the machine that keeps the data: it backs up the notes first, fills in each task title, marks filed tasks as archived, and drops the old names. Phone requests that still send a file name are refused with a clear message. The PC and phone screens follow in the next steps."
+    },
+    {
+      "item": "Settings saves by itself",
+      "detail": "No Save buttons in Settings any more: every box saves 1.5 seconds after typing stops (at most every 4 seconds), and keys keep their own Save key button. Old parts are gone (two old phone link boxes, the AI cost card, the context test, three old check buttons, the memory review queue, the receiver address boxes). The profile box says Sex with Male or Female on the PC and the phone, and shows a red line when none is picked. Skill tree sliders sit in the middle at their default (1.0x)."
+    },
     {
       "item": "Companion settings in one place",
       "detail": "The companion's live preview, face sliders, moods and performance moved into Settings > Companion. New companions start green (cyan in a focus block) with a tuned face. Boxes inside Settings are no longer white."
