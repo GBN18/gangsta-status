@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-16.14"
+    "docVersion": "2026-12-16.15"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Journal entries without a date",
+      "detail": "A journal title with extra words after its date now gives the date. If that day already has an entry, the text is added to it, so each day keeps one entry."
+    },
     {
       "item": "Daily and journal without file names",
       "detail": "Daily notes and journal entries are found by their date only. The Journal page no longer shows an old file name under each entry, and the two old \"where is today's file\" requests are gone."
