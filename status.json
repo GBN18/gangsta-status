@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-16.20"
+    "docVersion": "2026-12-16.21"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Phone notifications stand apart, and habits come back",
+      "detail": "Each kind of phone notification now shows as its own card on newer Android, which stacks an app's notifications together once there are two: every kind keeps a quiet summary of its own, and the always-on guard is a gold card. On the Home tab, a small \"Frozen and archived\" fold under the habits brings a habit back with one press, and adding a name that is frozen offers to unfreeze it."
+    },
     {
       "item": "New Settings on the phone",
       "detail": "The phone's Settings has 8 tabs (Setup, Profile, Alerts, Pages, Sync, Blocking, Privacy, Help) with a bronze line that shows where the row is scrolled. Explanations sit behind an \"i\", times show as hh:mm, app and website blocking are one card, the app-hopping card has no pop-ups, Phone sync shows when it last sent, and \"+ TASK\" left the setup checklist."
