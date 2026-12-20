@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-16.22"
+    "docVersion": "2026-12-16.25"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,18 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Water tracking (step 3 of 3: the phone)",
+      "detail": "The phone has a WATER tab (the glass, the buttons, today's drinks, 7 days, the goal and the quick amounts) and a lasting, silent water notification with the count and three buttons: the two quick amounts and Other, where the amount is typed right in the notification. Presses count at once, also offline, and the count starts again at the wake time. Settings > Profile has a weight box."
+    },
+    {
+      "item": "Water tracking (step 2 of 3: the desktop page)",
+      "detail": "A new Water page: a glass that fills toward the daily goal, +250 ml / +500 ml / Other buttons, today's drinks with a delete for mistakes, a 7-day bar chart with the goal line, the goal box with a helper that works it out from the weight, and the two quick amounts. Settings > Profile has a weight box, and Settings > Pages a Water switch."
+    },
+    {
+      "item": "Water tracking (step 1 of 3: the server)",
+      "detail": "A shared water count for the desktop and the phone: a daily goal in ml (2,500 until set, or worked out from the weight in Profile), a new day that starts at the wake time, a phone route with presses that count once, and chat that can log a drink and read the day's total. The Water page and the phone tab come next."
+    },
     {
       "item": "The Pomodoro picks up where it stopped",
       "detail": "If the desktop app closes while a Pomodoro is running (closed by hand or a crash), the companion asks on the next start whether to continue, with Continue and Not now buttons, on the same skill, task or quest. The timer comes back on the item used last (it used to pick one at random) and lets go only when that task is done or that quest is claimed. When a break ends, the companion offers to start the next focus block."
