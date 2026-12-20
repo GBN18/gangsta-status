@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-16.26"
+    "docVersion": "2026-12-16.27"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Shop prices follow the new WP pay",
+      "detail": "The shop's price rule now counts a normal day as 6 hours of medium work on the pay-by-hour formula, about 29 WP (it was 6 WP, set before the rework). A day of saving is now about 15 WP and 15 minutes of blocked time 4 WP. Rewards already in the shop keep their locked price."
+    },
     {
       "item": "A going-to-bed alarm on the phone",
       "detail": "The CLOCK tab has a going-to-bed alarm with no fixed time: pressing Going to bed sets it to ring after the time to fall asleep (15 min) plus the sleep length (7 h 30), so a press at 03:00 rings at 10:45. It rings once and waits for the next press, has an Undo, and uses the same normal or strict mode and mission as the other alarms."
