@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-16.30"
+    "docVersion": "2026-12-16.31"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -160,7 +160,7 @@
       "Calendar with a day, week and planning view; tasks and time blocks share one grid",
       "Day planner that proposes what could fit in each stretch of a day, from a list of activities, open tasks and quests",
       "Tasks and deadlines with quick-entry commands, priorities, recurrence, parking and archive",
-      "Skill tree with weekly quests, a work-point economy, per-skill coach chats, and a path for each skill that is discovered one step at a time",
+      "Skill tree with a Goal for each skill, quests, a work-point economy, per-skill coach chats, and a path that is discovered one step at a time",
       "Self-imposed website and phone-app blocking with standing rules, schedules and negotiated passes",
       "Shopping cart with user-defined columns, computed formulas, type lines and reference lists",
       "Habit and daily tracking, journal, long-term and episodic memory",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "The skill tree starts from a Goal",
+      "detail": "Every skill now has one Goal, with what you already know (Experience) and why you want it (Motivation), and a history of how the three changed. The assistant adds to the Experience by itself, with an undo, and only asks about the other two. One card, Gangsta recommends, replaces the quest suggestions and the path ideas; things you mention in chat but did not log wait there and pay once. A Boss is the final test of the Goal: beat it for Gold, or skip it. After a Goal you can finish, or start a Prestige: a new climb with a higher Goal that keeps all earned points. A few quests are in focus and the rest wait on a Shelf, and a skill with no progress for a while is called inactive, with nothing taken away. On the PC, the phone and the Crew board."
+    },
     {
       "item": "Two messenger link addons",
       "detail": "Two owner-only addons that run a small helper program on the PC. Other addons can read chats and send messages through one door, with send limits, known chats only and no read marks."
