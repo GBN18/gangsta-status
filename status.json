@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-16.31"
+    "docVersion": "2026-12-16.32"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Update Gangsta from inside the app",
+      "detail": "Settings has an Updates card on the PC and on the phone: the version, what is new, Update, and the download with a Stop button. A line at the top says when a new version is out. Nothing downloads before a press on Update, and Gangsta restarts only when asked. The phone installs the new version itself, with no browser and no code, after it checks that the file is really Gangsta's. An app that is too old for the server shows a clear Please update screen."
+    },
     {
       "item": "The skill tree starts from a Goal",
       "detail": "Every skill now has one Goal, with what you already know (Experience) and why you want it (Motivation), and a history of how the three changed. The assistant adds to the Experience by itself, with an undo, and only asks about the other two. One card, Gangsta recommends, replaces the quest suggestions and the path ideas; things you mention in chat but did not log wait there and pay once. A Boss is the final test of the Goal: beat it for Gold, or skip it. After a Goal you can finish, or start a Prestige: a new climb with a higher Goal that keeps all earned points. A few quests are in focus and the rest wait on a Shelf, and a skill with no progress for a while is called inactive, with nothing taken away. On the PC, the phone and the Crew board."
