@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-25.2"
+    "docVersion": "2026-12-26.1"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "A habit opens its block on the phone at once",
+      "detail": "A habit ticked on the desktop used to leave the phone's block screen up until the phone app was opened: the phone only fetched the day while the app was open, and its own old copy won over the server's answer. While a block screen is up, for an app or a website, the phone now asks what changed every few seconds and takes the screen down by itself. A habit ticked on the phone opens the block before the change is sent, so it works with no signal. Unticking shuts it again. On the Home tab, another week of habits shows its dots at once: the notes are read once for every day, not once for each day. The email login also remembers that its mail was sent, so closing Settings no longer starts it again."
+    },
     {
       "item": "Logging in with an email",
       "detail": "A person can log in with an email code, a login word of their own or Google, beside the codes used until now. A login service checks who the person is, once for each device; after that the device has its own key as before, so the app keeps working when the login service is away. The desktop app and the phone app open the login page in the browser and get a one-time code back that only they can use. An account that exists can add an email. New accounts are still by invitation. The app's own server keeps no email address. It is built and tested, and stays off until the login service is set up on the server. The privacy page (version 3) says what the login service keeps. A phone that still holds one account's data can no longer join another account."
