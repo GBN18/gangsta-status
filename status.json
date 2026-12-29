@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-29.1"
+    "docVersion": "2026-12-29.2"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Release 1.0.3",
+      "detail": "Release 1.0.3 of the desktop app, the always-on server and the phone app, cut from one commit that passed every check. The server keeps serving the release before it (1.0.2)."
+    },
     {
       "item": "Friends join by mail; the invite code is gone",
       "detail": "A new person now joins only by an invitation mail: they make a login there, and their account and the downloads open. The older invite code, which the admin made by hand, is removed from the server, both apps and the admin's script, and one that was still waiting opens nothing. The short code that one of your own devices shows to connect another one stays, as the backup for a day when the login does not work: on the join screens it is one line under the Sign in button. The download page has no code box any more: it opens the login. A release for friends now refuses to start until the login's settings are on their server, so nobody is left without a way in."
