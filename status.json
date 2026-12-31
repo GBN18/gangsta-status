@@ -10,7 +10,7 @@
     ],
     "maintainedBy": "The coding assistant that works on the repository, in the same commit as the change it describes. Nothing on this board is generated from the owner's data, his notes or the commit history — it is written by hand so that it cannot leak anything personal.",
     "containsNoPersonalData": true,
-    "docVersion": "2026-12-30.3"
+    "docVersion": "2026-12-31.1"
   },
   "overview": {
     "whatItIs": "A productivity and self-discipline companion: a desktop app, a phone app and an always-on server. It was built for one person and is becoming a build that a few friends can use, each with an account of their own.",
@@ -254,6 +254,10 @@
     ]
   },
   "latestUpdates": [
+    {
+      "item": "Release 1.0.4",
+      "detail": "Release 1.0.4 of the desktop app, the always-on server and the phone app, cut from one commit that passed every check. The server keeps serving the release before it (1.0.3)."
+    },
     {
       "item": "There is no Gangsta without a login",
       "detail": "The owner's rule: a PC or phone that is not signed in shows only the sign-in. The PC had four ways around it, all closed: a folder with files of no account, a starter file written in the first seconds (the fault of 1.0.3), a window that opened the app when the engine was slow to answer, and a PC the server no longer knew. Such files are set aside at the start and never deleted. The real phone app opened without a login when it was new or signed out; it does not any more, and its alarms and blocks still run while it is signed out. The phone app now has its server built in, so a new phone can sign in with no address to type: the friends' server in a friends' release, the owner's in the daily build, none in the builds the tests use. Being offline is not being signed out. The rule is in docs/accounts.md."
